@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <title>科研写作 Prompt 合集 · Research Writing Prompts</title>
-<meta name="description" content="25 个科研写作场景、46 条可复制 prompt。Research-writing prompts with search, filters and one-click copy.">
+<meta name="description" content="{{scenario_count}} 个科研写作场景、{{candidate_count}} 条可复制 prompt。Research-writing prompts with search, filters and one-click copy.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="科研写作 Prompt 合集 · Research Writing Prompts">
-<meta property="og:description" content="25 个科研写作场景、46 条可复制 prompt，支持搜索、筛选和一键复制。">
+<meta property="og:description" content="{{scenario_count}} 个科研写作场景、{{candidate_count}} 条可复制 prompt，支持搜索、筛选和一键复制。">
 <meta property="og:url" content="https://dengzhe-hou.github.io/Research-Writing-Prompts/">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://dengzhe-hou.github.io/Research-Writing-Prompts/">
@@ -582,6 +582,7 @@
 <script>
 const DATA = {{data_json}};
 const state = { q: "", cat: "all" };
+const FLAT = new Map();
 const $ = (s) => document.querySelector(s);
 const progress = $("#progress");
 
@@ -594,9 +595,17 @@ function md(s) {
 function haystack(sc) {
   return [
     sc.id, sc.title_zh, sc.title_en, sc.summary_zh, sc.summary_en,
-    sc.category_zh, sc.category_en,
+    sc.category_zh, sc.category_en, ...(sc.keywords || []),
     ...sc.candidates.flatMap((c) => [c.source_zh, c.source_en, c.highlight_zh, c.highlight_en, ...c.blocks])
   ].join(" ").toLowerCase();
+}
+// Every space-separated term must match. A term also matches with all spaces
+// removed from the text, so "去AI味" finds "去 AI 味".
+function searchTerms(q) {
+  return q.toLowerCase().split(/\s+/).filter(Boolean);
+}
+function matchesTerms(text, flat, terms) {
+  return terms.every((t) => text.includes(t) || flat.includes(t));
 }
 function copyText(text, btn) {
   const done = () => {
@@ -719,16 +728,17 @@ function renderList() {
       <div class="entries">${scs.map(cardHTML).join("")}</div>
     </section>`;
   }).join("");
+  document.querySelectorAll("#list .entry").forEach((el) => FLAT.set(el.id, el.dataset.text.replace(/\s+/g, "")));
 }
 function apply() {
-  const q = state.q.trim().toLowerCase();
+  const terms = searchTerms(state.q);
   let shown = 0;
   let cands = 0;
   document.querySelectorAll(".cat").forEach((section) => {
     let sectionShown = 0;
     section.querySelectorAll(".entry").forEach((el) => {
       const okCat = state.cat === "all" || el.dataset.cat === state.cat;
-      const okQ = !q || el.dataset.text.includes(q);
+      const okQ = !terms.length || matchesTerms(el.dataset.text, FLAT.get(el.id) || "", terms);
       const ok = okCat && okQ;
       el.hidden = !ok;
       if (ok) {
@@ -759,7 +769,9 @@ function resetFilters() {
 function openHash() {
   if (!location.hash) return;
   const el = document.getElementById(location.hash.slice(1));
-  if (!el) return;
+  // Only a prompt card (#p-1-1) opens its candidates. Section links such as
+  // #catalog or #list just scroll, so they no longer expand every card.
+  if (!el || !el.classList.contains("entry")) return;
   if (el.hidden) resetFilters();
   el.querySelectorAll("details").forEach((d) => { d.open = true; });
   el.scrollIntoView({ block: "start" });

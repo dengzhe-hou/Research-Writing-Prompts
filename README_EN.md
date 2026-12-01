@@ -128,7 +128,7 @@ Plain-text prompts for the 25 writing tasks that come up most often in research 
 [在此处粘贴你的中文草稿]
 ```
 
-[替代候选 →](CATALOG_EN.md#p-1-1)
+[Alternative candidate →](CATALOG_EN.md#p-1-1)
 
 </details>
 
@@ -180,7 +180,7 @@ Plain-text prompts for the 25 writing tasks that come up most often in research 
 [在此处粘贴你的英文 LaTeX 代码]
 ```
 
-[替代候选 →](CATALOG_EN.md#p-2-1)
+[Alternative candidate →](CATALOG_EN.md#p-2-1)
 
 </details>
 
@@ -235,7 +235,7 @@ Plain-text prompts for the 25 writing tasks that come up most often in research 
 [在此处粘贴你的中文论文段落]
 ```
 
-[替代候选 →](CATALOG_EN.md#p-2-2)
+[Alternative candidate →](CATALOG_EN.md#p-2-2)
 
 </details>
 
@@ -293,7 +293,7 @@ Plain-text prompts for the 25 writing tasks that come up most often in research 
 
 [Optional word-list reference](CATALOG_EN.md#p-2-3)
 
-[替代候选 →](CATALOG_EN.md#p-2-3)
+[Alternative candidate →](CATALOG_EN.md#p-2-3)
 
 </details>
 
@@ -347,7 +347,7 @@ Plain-text prompts for the 25 writing tasks that come up most often in research 
 [在此处粘贴你的中文学术文本]
 ```
 
-[替代候选 →](CATALOG_EN.md#p-2-4)
+[Alternative candidate →](CATALOG_EN.md#p-2-4)
 
 </details>
 
@@ -399,7 +399,7 @@ Plain-text prompts for the 25 writing tasks that come up most often in research 
 [在此处粘贴你的英文 LaTeX 代码]
 ```
 
-[替代候选 →](CATALOG_EN.md#p-3-1)
+[Alternative candidate →](CATALOG_EN.md#p-3-1)
 
 </details>
 
@@ -450,7 +450,7 @@ Plain-text prompts for the 25 writing tasks that come up most often in research 
 [在此处粘贴你的英文 LaTeX 代码]
 ```
 
-[替代候选 →](CATALOG_EN.md#p-3-2)
+[Alternative candidate →](CATALOG_EN.md#p-3-2)
 
 </details>
 
@@ -484,7 +484,7 @@ Plain-text prompts for the 25 writing tasks that come up most often in research 
 [在此处粘贴你的英文 LaTeX 代码]
 ```
 
-[替代候选 →](CATALOG_EN.md#p-3-3)
+[Alternative candidate →](CATALOG_EN.md#p-3-3)
 
 </details>
 
@@ -519,7 +519,7 @@ Plain-text prompts for the 25 writing tasks that come up most often in research 
 [在此处粘贴文献综述或相关工作总结]
 ```
 
-[替代候选 →](CATALOG_EN.md#p-4-1)
+[Alternative candidate →](CATALOG_EN.md#p-4-1)
 
 </details>
 
@@ -548,7 +548,7 @@ Plain-text prompts for the 25 writing tasks that come up most often in research 
 [在此处粘贴论文内容，包括背景、方法和关键结果]
 ```
 
-[替代候选 →](CATALOG_EN.md#p-4-2)
+[Alternative candidate →](CATALOG_EN.md#p-4-2)
 
 </details>
 
@@ -568,7 +568,7 @@ Plain-text prompts for the 25 writing tasks that come up most often in research 
 只使用我提供的文献或你实际检索到的文献。不要编造检索结果数量、筛选数字或参考文献；没有依据的地方标为 [待检索]。
 ```
 
-[替代候选 →](CATALOG_EN.md#p-4-3)
+[Alternative candidate →](CATALOG_EN.md#p-4-3)
 
 </details>
 
@@ -593,7 +593,7 @@ Plain-text prompts for the 25 writing tasks that come up most often in research 
 [在此处粘贴方法描述]
 ```
 
-[替代候选 →](CATALOG_EN.md#p-4-4)
+[Alternative candidate →](CATALOG_EN.md#p-4-4)
 
 </details>
 
@@ -615,7 +615,7 @@ Method and baselines: [BRIEFLY DESCRIBE YOUR METHOD AND WHAT IT IS COMPARED WITH
 Results: [PASTE YOUR RESULTS TABLE OR DATA]
 ```
 
-[替代候选 →](CATALOG_EN.md#p-4-5)
+[Alternative candidate →](CATALOG_EN.md#p-4-5)
 
 </details>
 
@@ -645,7 +645,7 @@ Results: [PASTE YOUR RESULTS TABLE OR DATA]
 [在此处粘贴研究问题、主要贡献、关键结果和局限性（可直接粘贴摘要和结果段落）]
 ```
 
-[替代候选 →](CATALOG_EN.md#p-4-6)
+[Alternative candidate →](CATALOG_EN.md#p-4-6)
 
 </details>
 
@@ -670,7 +670,7 @@ Results: [PASTE YOUR RESULTS TABLE OR DATA]
    - 可行的方法：
 ```
 
-[替代候选 →](CATALOG_EN.md#p-4-7)
+[Alternative candidate →](CATALOG_EN.md#p-4-7)
 
 </details>
 
@@ -704,7 +704,7 @@ Results: [PASTE YOUR RESULTS TABLE OR DATA]
 [在此处粘贴摘要或主要贡献]
 ```
 
-[替代候选 →](CATALOG_EN.md#p-4-8)
+[Alternative candidate →](CATALOG_EN.md#p-4-8)
 
 </details>
 
@@ -793,7 +793,7 @@ Results: [PASTE YOUR RESULTS TABLE OR DATA]
 [在此处粘贴你的 Excel 数据或实验结果文本]
 ```
 
-[替代候选 →](CATALOG_EN.md#p-5-1)
+[Alternative candidate →](CATALOG_EN.md#p-5-1)
 
 </details>
 
@@ -981,7 +981,7 @@ Results: [PASTE YOUR RESULTS TABLE OR DATA]
 [在此处粘贴你的论文摘要(Abs) + 方法部分描述]
 ```
 
-[替代候选 →](CATALOG_EN.md#p-5-5)
+[Alternative candidate →](CATALOG_EN.md#p-5-5)
 
 </details>
 
@@ -1028,7 +1028,7 @@ Results: [PASTE YOUR RESULTS TABLE OR DATA]
 [在此处粘贴论文 PDF 或完整 LaTeX 源码]
 ```
 
-[替代候选 →](CATALOG_EN.md#p-6-1)
+[Alternative candidate →](CATALOG_EN.md#p-6-1)
 
 </details>
 
@@ -1097,7 +1097,7 @@ Results: [PASTE YOUR RESULTS TABLE OR DATA]
 [可选：粘贴修改后的论文或章节列表，用于定位章节和页码]
 ```
 
-[替代候选 →](CATALOG_EN.md#p-6-2)
+[Alternative candidate →](CATALOG_EN.md#p-6-2)
 
 </details>
 
@@ -1161,7 +1161,7 @@ Sincerely,
 [可选：粘贴通讯作者信息，以及你已确定的推荐审稿人、利益冲突、数据可用性等内容]
 ```
 
-[替代候选 →](CATALOG_EN.md#p-6-3)
+[Alternative candidate →](CATALOG_EN.md#p-6-3)
 
 </details>
 

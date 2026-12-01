@@ -39,6 +39,7 @@ categories:
     summary_zh: 中译英：贴中文草稿，得到能放进 LaTeX 的英文段落，附中文回译供核对
     summary_en: 'Chinese → English: paste a Chinese draft, get a LaTeX-ready English paragraph plus a Chinese back-translation'
     category: translation
+    keywords: [translate, 中翻英]
     candidates:
     - tier: primary
       source_zh: '[Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing)（改编：角色改为可填领域，时态按领域惯例，含转述前人研究时）'
@@ -131,6 +132,7 @@ categories:
     summary_zh: 英文润色：贴英文 LaTeX，得到润色稿、中文直译和修改日志
     summary_en: 'English polish: paste English LaTeX, get the polished text plus a Chinese translation and a Chinese change log'
     category: polishing
+    keywords: [论文润色, 英文论文润色, proofread, proofreading, language editing]
     candidates:
     - tier: primary
       source_zh: '[Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing)（改编：角色改为可填领域）'
@@ -200,6 +202,7 @@ categories:
     summary_zh: 中文润色：贴中文段落，只改该改的地方，原文没问题就原样返回；草稿还很零散的，用完整目录里的替代那条
     summary_en: 'Chinese polish: paste a Chinese paragraph; it only fixes real problems and returns good text unchanged (for rough notes, use the alternative in the full catalog)'
     category: polishing
+    keywords: [论文润色, 中文论文润色]
     candidates:
     - tier: primary
       source_zh: '[Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing)（改编：角色改为可填领域；“实验结果表明”改为“结果表明”，不再默认是实验研究）'
@@ -308,6 +311,7 @@ categories:
     summary_zh: 英文去 AI 味：贴英文 LaTeX，换掉 delve、leverage 这类词；本来自然的段落原样通过
     summary_en: 'De-AI English: paste English LaTeX; replaces words like delve and leverage, leaves natural text alone (adds a Chinese translation and change log)'
     category: polishing
+    keywords: [humanize]
     candidates:
     - tier: primary
       source_zh: '[Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing)（改编：角色改为可填领域；转义规则限定为正文中未转义的字符，撤销修改的判定写清；附带词表移为可选参考）'
@@ -536,6 +540,7 @@ categories:
     summary_zh: 缩写：贴英文 LaTeX，压缩 10-20%，参数一个不丢
     summary_en: 'Shorten: paste English LaTeX; trims 10-20% and keeps every parameter (adds a Chinese translation and change log)'
     category: restructuring
+    keywords: [精简, condense]
     candidates:
     - tier: primary
       source_zh: '[Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing)（改编：转义规则限定为正文中未转义的字符，原文已有的斜体和引号保持不变）'
@@ -1070,6 +1075,7 @@ categories:
     summary_zh: 标题：贴摘要或主要贡献，填目标期刊，得到 3 到 5 个标题候选和各自的理由
     summary_en: 'Title: paste the abstract or key contributions and name the venue; get 3 to 5 title options, each with a short rationale (rationales in Chinese)'
     category: paper-sections
+    keywords: [题目, 论文题目]
     candidates:
     - tier: primary
       source_zh: '改编自 [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills/blob/b8d050f24f2e1c465c4410eace8634ea3af15930/academic-paper/references/intro_title_rhetoric_guide.md) 的 intro_title_rhetoric_guide「Part 2: Title Crafting」（上游是写作指南，不是 prompt；按其中的标题结构、标题类型和检查清单改写成中文 prompt，目标期刊输入栏、每个候选的理由、大小写规则、[待补] 和不编造的要求为本仓库添加；CC BY-NC 4.0，仅限非商业使用）'
@@ -1260,6 +1266,7 @@ categories:
     summary_zh: 绘图推荐：贴数据表和想强调的结论，得到 1 到 2 种推荐图表和画法规范
     summary_en: 'Figure choice: paste the data and the point to make, get 1 or 2 chart types with drawing guidelines (replies in Chinese)'
     category: experiments-figures
+    keywords: [画图, 作图, 可视化]
     candidates:
     - tier: primary
       source_zh: 改编自 [Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing) 的「实验绘图推荐」小节；修正帕累托前沿与雷达图说明，角色改为可填领域，其余保留原文
@@ -1341,6 +1348,7 @@ categories:
     summary_zh: 图标题：写一句中文图片描述，得到规范的英文图标题（按 LaTeX 转义 % _ &，用 Word 的删掉 prompt 里转义那一行）
     summary_en: 'Figure caption: write a Chinese description, get an English caption (LaTeX-escaped; for Word, delete the escaping line)'
     category: experiments-figures
+    keywords: [图注]
     candidates:
     - tier: primary
       source_zh: '[Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing)（改编：目标期刊或会议改为可填）'
@@ -1382,6 +1390,7 @@ categories:
     summary_zh: 表标题：写一句中文表格描述，得到规范的英文表标题（按 LaTeX 转义 % _ &，用 Word 的删掉 prompt 里转义那一行）
     summary_en: 'Table caption: write a Chinese description, get an English caption (LaTeX-escaped; for Word, delete the escaping line)'
     category: experiments-figures
+    keywords: [表注]
     candidates:
     - tier: primary
       source_zh: '[Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing)（改编：目标期刊或会议改为可填）'
@@ -1512,6 +1521,7 @@ categories:
     summary_zh: 投稿前自审：贴整篇论文，按目标期刊/会议的审稿表（没有则按新颖性/严谨性/清晰度/影响力）评分，并给出每个弱点的修法
     summary_en: 'Self-review before submission: paste the paper; score it against the venue review form (or novelty/rigor/clarity/impact) and get a fix for each weakness'
     category: review-submission
+    keywords: [模拟审稿, peer review]
     candidates:
     - tier: primary
       source_zh: 删节改编自 [Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing)「论文整体以 Reviewer 视角进行审视」（角色改为可填领域，严谨性按本领域标准判断）
@@ -1589,6 +1599,7 @@ categories:
     summary_zh: 回复审稿人：贴审稿意见和你实际做的修改，得到完整回复信和修改对照表
     summary_en: 'Response to reviewers: paste the comments and what you actually changed, get a full response letter and change log'
     category: review-submission
+    keywords: [修改说明, rebuttal, 大修, 小修, response letter]
     candidates:
     - tier: primary
       source_zh: 改编自 [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) 的 revision_coach_agent、revision_tracking_template 和 revision_response_template（合并后中文重写，目标期刊或会议改为可填；CC BY-NC 4.0，仅限非商业使用）

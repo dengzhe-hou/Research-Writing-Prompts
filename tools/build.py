@@ -165,7 +165,8 @@ def render_prompts(data: dict, zh: bool) -> str:
                 out.append("[可选参考词表](CATALOG.md#p-2-3)" if zh else "[Optional word-list reference](CATALOG_EN.md#p-2-3)")
                 out.append("")
             if has_alt:
-                out.append(f"[替代候选 →]({'CATALOG.md' if zh else 'CATALOG_EN.md'}#{anchor(sc['id'])})")
+                label = "替代候选 →" if zh else "Alternative candidate →"
+                out.append(f"[{label}]({'CATALOG.md' if zh else 'CATALOG_EN.md'}#{anchor(sc['id'])})")
                 out.append("")
             out += ["</details>", ""]
     return "\n".join(out).rstrip() + "\n"
@@ -242,6 +243,7 @@ def render_site_data(data: dict) -> dict:
                 "category": cat["id"],
                 "category_zh": cat["title_zh"],
                 "category_en": cat["title_en"],
+                "keywords": sc.get("keywords", []),
                 "candidates": [
                     {
                         "tier": ca["tier"],
