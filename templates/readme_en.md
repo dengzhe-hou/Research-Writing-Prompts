@@ -31,6 +31,8 @@
 
 Plain-text prompts for the {{scenario_count}} writing tasks that come up most often in research papers, one recommended prompt per task, all in [section 4](#4-prompts). Copy one into ChatGPT, Claude, Gemini, DeepSeek, Kimi or any other chat model. Most are collected or adapted from public projects; every entry names its source and license.
 
+Most prompts are written in Chinese, for researchers who draft in Chinese and publish in English. They produce English paper text, and many also return a Chinese translation or change log. To get everything in English, add `Reply in English` at the end of your input.
+
 > [!NOTE]
 > The [full catalog](CATALOG_EN.md) has {{candidate_count}} candidate templates, including alternatives for most scenarios. Some candidates contain several short prompts; pick the one that fits. There is also a [web version](https://dengzhe-hou.github.io/Research-Writing-Prompts/) with search, category filters and one-click copy.
 
@@ -94,8 +96,8 @@ For multi-step work such as literature reviews, drafting a whole paper or rebutt
 
 {{sources_table}}
 
-- Prompts written for this repository, the catalog arrangement and the site: **CC BY 4.0**, see [LICENSE](LICENSE).
-- Scripts under `tools/`: **MIT**, see [LICENSE-CODE](LICENSE-CODE).
+- Prompts written for this repository, the catalog arrangement and the site's content: **CC BY 4.0**, see [LICENSE](LICENSE).
+- Scripts under `tools/` and `eval/`, and the site's code: **MIT**, see [LICENSE-CODE](LICENSE-CODE).
 - Third-party prompts remain the property of their authors; per-entry status is in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). This repository does not relicense third-party content.
 
 Have a prompt that works well? [Submit it with a form](https://github.com/dengzhe-hou/Research-Writing-Prompts/issues/new?template=1_submit_prompt.yml), no Git needed. If a prompt misbehaves, [suggest an improvement](https://github.com/dengzhe-hou/Research-Writing-Prompts/issues/new?template=2_improve_prompt.yml). Accepted submissions and adopted suggestions are credited with your GitHub username on the prompt's source line and in the [CHANGELOG](CHANGELOG.md).

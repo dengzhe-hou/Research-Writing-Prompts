@@ -2,7 +2,7 @@
 
 This repository collects and adapts prompts from several public projects. The
 catalog text, the arrangement and the prompts written for this repository are
-licensed under CC BY 4.0 (see `LICENSE`). Scripts under `tools/` are licensed
+licensed under CC BY 4.0 (see `LICENSE`). Scripts under `tools/` and `eval/` and the site code are licensed
 under MIT (see `LICENSE-CODE`). **Third-party prompts are not relicensed by
 this repository.** Their copyright remains with their authors.
 

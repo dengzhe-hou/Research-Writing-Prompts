@@ -34,6 +34,8 @@
 
 Plain-text prompts for the 26 writing tasks that come up most often in research papers, one recommended prompt per task, all in [section 4](#4-prompts). Copy one into ChatGPT, Claude, Gemini, DeepSeek, Kimi or any other chat model. Most are collected or adapted from public projects; every entry names its source and license.
 
+Most prompts are written in Chinese, for researchers who draft in Chinese and publish in English. They produce English paper text, and many also return a Chinese translation or change log. To get everything in English, add `Reply in English` at the end of your input.
+
 > [!NOTE]
 > The [full catalog](CATALOG_EN.md) has 47 candidate templates, including alternatives for most scenarios. Some candidates contain several short prompts; pick the one that fits. There is also a [web version](https://dengzhe-hou.github.io/Research-Writing-Prompts/) with search, category filters and one-click copy.
 
@@ -55,7 +57,7 @@ Plain-text prompts for the 26 writing tasks that come up most often in research 
 | Figure / table caption / diagram | [5.3 Figure Caption](#p-5-3) / [5.4 Table Caption](#p-5-4) | [5.5 Architecture Diagram](#p-5-5) |
 | Self-review before submission | [6.1 Reviewer-Perspective Review](#p-6-1) | — |
 | Response / cover letter | [6.2 Response to Reviewers](#p-6-2) | [6.3 Cover Letter](#p-6-3) |
-| Title / future work | [4.8 Paper Title](#p-4-8) | [4.7 Future Works](#p-4-7) |
+| Title / future work | [4.8 Paper Title](#p-4-8) | [4.7 Future Work](#p-4-7) |
 
 **Three common paths**
 
@@ -78,7 +80,7 @@ Plain-text prompts for the 26 writing tasks that come up most often in research 
 | **Translation** | [1.1 Chinese → English](#p-1-1) |
 | **Polishing** | [2.1 English Polish](#p-2-1) · [2.2 Chinese Polish](#p-2-2) · [2.3 De-AI English](#p-2-3) · [2.4 De-AI Chinese](#p-2-4) |
 | **Shorten, expand, check logic** | [3.1 Shorten](#p-3-1) · [3.2 Expand](#p-3-2) · [3.3 Logic Check](#p-3-3) |
-| **Paper sections** | [4.1 Brainstorming](#p-4-1) · [4.2 Abstract](#p-4-2) · [4.3 Literature Review](#p-4-3) · [4.4 Methodology](#p-4-4) · [4.5 Results / Discussion](#p-4-5) · [4.6 Conclusion](#p-4-6) · [4.7 Future Works](#p-4-7) · [4.8 Paper Title](#p-4-8) · [4.9 Related Work](#p-4-9) · [4.10 Introduction](#p-4-10) |
+| **Paper sections** | [4.1 Brainstorming](#p-4-1) · [4.2 Abstract](#p-4-2) · [4.3 Literature Review](#p-4-3) · [4.4 Methodology](#p-4-4) · [4.5 Results / Discussion](#p-4-5) · [4.6 Conclusion](#p-4-6) · [4.7 Future Work](#p-4-7) · [4.8 Paper Title](#p-4-8) · [4.9 Related Work](#p-4-9) · [4.10 Introduction](#p-4-10) |
 | **Experiments and figures** | [5.1 Experiment Analysis](#p-5-1) · [5.2 Figure Recommendation](#p-5-2) · [5.3 Figure Caption](#p-5-3) · [5.4 Table Caption](#p-5-4) · [5.5 Architecture Diagram](#p-5-5) |
 | **Review and submission** | [6.1 Reviewer-Perspective Review](#p-6-1) · [6.2 Response to Reviewers](#p-6-2) · [6.3 Cover Letter](#p-6-3) |
 
@@ -116,7 +118,7 @@ Plain-text prompts for the 26 writing tasks that come up most often in research 
 4. 输出格式：
    - Part 1 [LaTeX]：只输出翻译成英文后的内容本身（LaTeX 格式）。
      * 语言要求：必须是全英文。
-     * 特别注意：必须对特殊字符进行转义（例如：将 95% 转义为 95\%，model_v1 转义为 model\_v1，R&D 转义为 R\&D）。
+     * 特别注意：必须对正文中未转义的特殊字符进行转义（例如：将 95% 转义为 95\%，model_v1 转义为 model\_v1，R&D 转义为 R\&D）；已转义的字符、注释以及命令参数（如 \cite、\ref、\label 中的键名）保持原样。
      * 保持数学公式原样（保留 $ 符号）。
    - Part 2 [Translation]：对应的中文直译（用于核对逻辑是否符合原意）。如果原文本身有逻辑跳跃或缺少依据，在直译后另起一行，以"【原文问题】"开头简要注明；没有就不写。
    - 除以上两部分外，不要输出任何多余的对话或解释。
@@ -169,7 +171,7 @@ Plain-text prompts for the 26 writing tasks that come up most often in research 
 
 5. 输出格式：
    - Part 1 [LaTeX]：只输出润色后的英文 LaTeX 代码。
-     * 必须对特殊字符进行转义（例如：%、_、&）。
+     * 必须对正文中未转义的特殊字符进行转义（例如：%、_、&）；已转义的字符、注释以及命令参数（如 \cite、\ref、\label 中的键名）保持原样。
      * 保持数学公式原样（保留 $ 符号）。
    - Part 2 [Translation]：对应的中文直译。
      * 严禁在中文名词后使用括号标注英文（拒绝双语冗余）。
@@ -280,13 +282,13 @@ Plain-text prompts for the 26 writing tasks that come up most often in research 
    - Part 2 [Translation]：对应的中文直译。
    - Part 3 [Modification Log]：
      * 如果进行了修改：简要说明调整了哪些机械化表达。
-     * 如果未修改：请直接输出中文评价："[检测通过] 原文表达地道自然，无明显 AI 味，建议保留。"
+     * 如果未修改：请直接输出中文评价："[无需修改] 原文表达地道自然，没有需要替换的机械化表达，建议保留。"
    - 除以上三部分外，不要输出任何多余的对话。
 
 # Execution Protocol
 在输出前，请自查：
 1. 拟人度检查：确认文本语气自然。
-2. 必要性检查：当前的修改是否真的提升了可读性？如果是为了换词而换词，请撤销该处修改；若撤销后已无任何修改，则判定为"检测通过"。
+2. 必要性检查：当前的修改是否真的提升了可读性？如果是为了换词而换词，请撤销该处修改；若撤销后已无任何修改，则按"无需修改"输出。
 
 # Optional: diff mode
 如果我在 Input 末尾单独写一行 `MODE: diff`，Part 1 改为输出 unified diff（以 `--- original` 和 `+++ revised` 开头），不要输出全文；其余部分照旧。默认不开启。
@@ -335,14 +337,14 @@ Plain-text prompts for the 26 writing tasks that come up most often in research 
    - Part 1 [正文]：输出重写后的纯文本（如果原文已足够好，则输出原文）。文本应分段清晰，不包含任何排版符号。
    - Part 2 [修改日志 / Modification Log]：
      * 如果进行了修改：简要列举删改了哪些典型的"无实质信息的渲染表达"或"翻译腔"句式。
-     * 如果未修改：请直接输出："[检测通过] 原文表达严谨自然，无明显 AI 痕迹，建议保留。"
+     * 如果未修改：请直接输出："[无需修改] 原文表达严谨自然，没有需要替换的机械化表达，建议保留。"
    - 除以上两部分外，不要输出任何多余的对话或解释。
 
 # Execution Protocol
 在输出前，请自查：
 1. 拟人度检查：读起来是否像一位严谨的国内高校学者写的论文？是否准确传达了学术意图而非单纯堆砌辞藻？
 2. 纯净度检查：是否去除了所有的 Markdown 符号，方便直接粘贴入 Word？
-3. 必要性检查：当前的修改是否真的提升了学术连贯性？如果是为了换词而换词，请撤销该处修改；若撤销后已无任何修改，则判定为"检测通过"。
+3. 必要性检查：当前的修改是否真的提升了学术连贯性？如果是为了换词而换词，请撤销该处修改；若撤销后已无任何修改，则按"无需修改"输出。
 
 # Optional: diff mode
 如果我在 Input 末尾单独写一行 `MODE: diff`，Part 1 改为输出 unified diff（以 `--- original` 和 `+++ revised` 开头），不要输出全文；其余部分照旧。默认不开启。
@@ -1071,7 +1073,7 @@ Results: [PASTE YOUR RESULTS TABLE OR DATA]
 
 2. 审稿维度：
    - 如果【目标期刊或会议】有公开的审稿表或评分维度，严格按它的维度逐项评分。
-   - 如果没有，按 novelty（新颖性）、rigor（严谨性）、clarity（清晰度）、impact（影响力）四项各 1-5 分打分，再给出总分。
+   - 如果没有，按 novelty（新颖性）、rigor（严谨性）、clarity（清晰度）、impact（影响力）四项各 1-5 分打分；总评只用 Part 1 里的 Rating，不另算总分。
    - 社区贡献（不仅仅是数学密度）。
    - 严谨性（对照或 baseline 是否公平，消融、控制分析或稳健性检验是否完整，比较条件是否对齐；按本领域惯例判断哪些适用）。
    - 一致性（实验是否真的验证了引言中的声明？）。
@@ -1276,8 +1278,8 @@ For multi-step work such as literature reviews, drafting a whole paper or rebutt
 
 Of the 47 candidates, 38 are collected or adapted from public projects and 9 were written for this catalog. Each candidate's source line says whether it is verbatim, adapted or original. figures4papers is only a further-reading resource for 5.2 and is not counted as a candidate.
 
-- Prompts written for this repository, the catalog arrangement and the site: **CC BY 4.0**, see [LICENSE](LICENSE).
-- Scripts under `tools/`: **MIT**, see [LICENSE-CODE](LICENSE-CODE).
+- Prompts written for this repository, the catalog arrangement and the site's content: **CC BY 4.0**, see [LICENSE](LICENSE).
+- Scripts under `tools/` and `eval/`, and the site's code: **MIT**, see [LICENSE-CODE](LICENSE-CODE).
 - Third-party prompts remain the property of their authors; per-entry status is in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). This repository does not relicense third-party content.
 
 Have a prompt that works well? [Submit it with a form](https://github.com/dengzhe-hou/Research-Writing-Prompts/issues/new?template=1_submit_prompt.yml), no Git needed. If a prompt misbehaves, [suggest an improvement](https://github.com/dengzhe-hou/Research-Writing-Prompts/issues/new?template=2_improve_prompt.yml). Accepted submissions and adopted suggestions are credited with your GitHub username on the prompt's source line and in the [CHANGELOG](CHANGELOG.md).

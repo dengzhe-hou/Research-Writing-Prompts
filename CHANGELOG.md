@@ -7,6 +7,15 @@ versioned as a whole; individual prompts keep stable numeric IDs.
 
 ### Fixed
 
+- 1.1 and 2.1 escape only unescaped characters in the text and leave keys
+  in `\cite`, `\ref` and `\label` alone, as 2.3, 3.1 and 3.2 already did.
+- 2.3 and 2.4 say [无需修改] instead of [检测通过] when nothing needs
+  changing, so the result is not mistaken for an AI-detection verdict.
+- 6.1 gives one overall score (the 1-10 rating) instead of two.
+- 4.7's English title is Future Work.
+- The READMEs now match the site footer: content is CC BY 4.0, and the
+  scripts and site code are MIT. README_EN says that most prompts are in
+  Chinese and how to get English-only output.
 - Web version: the 浏览目录 button and the skip link no longer expand every
   prompt card. Only a link to a single card, such as `#p-1-1`, opens it.
 - Web version search now requires every space-separated word to match and

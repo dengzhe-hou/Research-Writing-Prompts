@@ -27,7 +27,7 @@
 | [Translation](#cat-translation) | [1.1 Chinese → English](#p-1-1) |
 | [Polishing](#cat-polishing) | [2.1 English Polish](#p-2-1) · [2.2 Chinese Polish](#p-2-2) · [2.3 De-AI English](#p-2-3) · [2.4 De-AI Chinese](#p-2-4) |
 | [Shorten, expand, check logic](#cat-restructuring) | [3.1 Shorten](#p-3-1) · [3.2 Expand](#p-3-2) · [3.3 Logic Check](#p-3-3) |
-| [Paper sections](#cat-paper-sections) | [4.1 Brainstorming](#p-4-1) · [4.2 Abstract](#p-4-2) · [4.3 Literature Review](#p-4-3) · [4.4 Methodology](#p-4-4) · [4.5 Results / Discussion](#p-4-5) · [4.6 Conclusion](#p-4-6) · [4.7 Future Works](#p-4-7) · [4.8 Paper Title](#p-4-8) · [4.9 Related Work](#p-4-9) · [4.10 Introduction](#p-4-10) |
+| [Paper sections](#cat-paper-sections) | [4.1 Brainstorming](#p-4-1) · [4.2 Abstract](#p-4-2) · [4.3 Literature Review](#p-4-3) · [4.4 Methodology](#p-4-4) · [4.5 Results / Discussion](#p-4-5) · [4.6 Conclusion](#p-4-6) · [4.7 Future Work](#p-4-7) · [4.8 Paper Title](#p-4-8) · [4.9 Related Work](#p-4-9) · [4.10 Introduction](#p-4-10) |
 | [Experiments and figures](#cat-experiments-figures) | [5.1 Experiment Analysis](#p-5-1) · [5.2 Figure Recommendation](#p-5-2) · [5.3 Figure Caption](#p-5-3) · [5.4 Table Caption](#p-5-4) · [5.5 Architecture Diagram](#p-5-5) |
 | [Review and submission](#cat-review-submission) | [6.1 Reviewer-Perspective Review](#p-6-1) · [6.2 Response to Reviewers](#p-6-2) · [6.3 Cover Letter](#p-6-3) |
 
@@ -43,7 +43,7 @@
 
 ### Primary Candidate
 
-> Source: [Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing) (adapted: role made field-neutral; tense follows the field's convention, including when reporting earlier studies; a faithfulness rule was added, and logic gaps in the source are now flagged rather than filled)
+> Source: [Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing) (adapted: role made field-neutral; tense follows the field's convention, including when reporting earlier studies; a faithfulness rule was added, and logic gaps in the source are now flagged rather than filled; escaping limited to unescaped characters in the text)
 
 ```text
 # Role
@@ -71,7 +71,7 @@
 4. 输出格式：
    - Part 1 [LaTeX]：只输出翻译成英文后的内容本身（LaTeX 格式）。
      * 语言要求：必须是全英文。
-     * 特别注意：必须对特殊字符进行转义（例如：将 95% 转义为 95\%，model_v1 转义为 model\_v1，R&D 转义为 R\&D）。
+     * 特别注意：必须对正文中未转义的特殊字符进行转义（例如：将 95% 转义为 95\%，model_v1 转义为 model\_v1，R&D 转义为 R\&D）；已转义的字符、注释以及命令参数（如 \cite、\ref、\label 中的键名）保持原样。
      * 保持数学公式原样（保留 $ 符号）。
    - Part 2 [Translation]：对应的中文直译（用于核对逻辑是否符合原意）。如果原文本身有逻辑跳跃或缺少依据，在直译后另起一行，以"【原文问题】"开头简要注明；没有就不写。
    - 除以上两部分外，不要输出任何多余的对话或解释。
@@ -106,7 +106,7 @@
 
 2. 格式要求：
    - 保持原文的逻辑结构
-   - 对 LaTeX 特殊字符进行转义
+   - 对正文中未转义的 LaTeX 特殊字符进行转义，已转义的字符和 \cite、\ref、\label 里的键名保持原样
    - 保留数学公式原样
 
 3. 输出格式：
@@ -131,7 +131,7 @@
 
 ### Primary Candidate
 
-> Source: [Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing) (adapted: role made field-neutral; the task now asks for a full polish that keeps the meaning, and a faithfulness rule was added)
+> Source: [Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing) (adapted: role made field-neutral; the task now asks for a full polish that keeps the meaning, a faithfulness rule was added, and escaping is limited to unescaped characters in the text)
 
 ```text
 # Role
@@ -162,7 +162,7 @@
 
 5. 输出格式：
    - Part 1 [LaTeX]：只输出润色后的英文 LaTeX 代码。
-     * 必须对特殊字符进行转义（例如：%、_、&）。
+     * 必须对正文中未转义的特殊字符进行转义（例如：%、_、&）；已转义的字符、注释以及命令参数（如 \cite、\ref、\label 中的键名）保持原样。
      * 保持数学公式原样（保留 $ 符号）。
    - Part 2 [Translation]：对应的中文直译。
      * 严禁在中文名词后使用括号标注英文（拒绝双语冗余）。
@@ -303,7 +303,7 @@ Paraphrase the text using more academic and scientific language. Use a neutral t
 
 ### Primary Candidate
 
-> Source: [Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing) (adapted: role made field-neutral; escaping limited to unescaped characters in the text, and the undo-then-pass rule clarified; the accompanying word list was moved to optional reference; a faithfulness rule was added)
+> Source: [Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing) (adapted: role made field-neutral; escaping limited to unescaped characters in the text, and the undo-then-pass rule clarified; the accompanying word list was moved to optional reference; a faithfulness rule was added; the no-change marker 检测通过 became 无需修改)
 
 ```text
 # Role
@@ -339,13 +339,13 @@ Paraphrase the text using more academic and scientific language. Use a neutral t
    - Part 2 [Translation]：对应的中文直译。
    - Part 3 [Modification Log]：
      * 如果进行了修改：简要说明调整了哪些机械化表达。
-     * 如果未修改：请直接输出中文评价："[检测通过] 原文表达地道自然，无明显 AI 味，建议保留。"
+     * 如果未修改：请直接输出中文评价："[无需修改] 原文表达地道自然，没有需要替换的机械化表达，建议保留。"
    - 除以上三部分外，不要输出任何多余的对话。
 
 # Execution Protocol
 在输出前，请自查：
 1. 拟人度检查：确认文本语气自然。
-2. 必要性检查：当前的修改是否真的提升了可读性？如果是为了换词而换词，请撤销该处修改；若撤销后已无任何修改，则判定为"检测通过"。
+2. 必要性检查：当前的修改是否真的提升了可读性？如果是为了换词而换词，请撤销该处修改；若撤销后已无任何修改，则按"无需修改"输出。
 
 # Optional: diff mode
 如果我在 Input 末尾单独写一行 `MODE: diff`，Part 1 改为输出 unified diff（以 `--- original` 和 `+++ revised` 开头），不要输出全文；其余部分照旧。默认不开启。
@@ -354,7 +354,7 @@ Paraphrase the text using more academic and scientific language. Use a neutral t
 [在此处粘贴你的英文 LaTeX 代码]
 ```
 
-💡 **Highlights**: Self-review protocol, modification threshold ("better to leave it than to change it"), human-likeness check. The upstream word list is kept separately as an optional reference.
+💡 **Highlights**: Self-review protocol, modification threshold ("better to leave it than to change it"), human-likeness check. The upstream word list is kept separately as an optional reference. When nothing needs changing it says [无需修改]; this is the model's judgment of style, not an AI-detection result.
 
 <details>
 <summary>Optional reference word list</summary>
@@ -413,7 +413,7 @@ Output the rewritten text directly, without additional commentary.
 
 ### Primary Candidate
 
-> Source: [Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing) (adapted: role made field-neutral; the example no longer adds claims such as 显著 that the input lacks, and the undo-then-pass rule clarified)
+> Source: [Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing) (adapted: role made field-neutral; the example no longer adds claims such as 显著 that the input lacks, and the undo-then-pass rule clarified; the no-change marker 检测通过 became 无需修改)
 
 ```text
 # Role
@@ -445,14 +445,14 @@ Output the rewritten text directly, without additional commentary.
    - Part 1 [正文]：输出重写后的纯文本（如果原文已足够好，则输出原文）。文本应分段清晰，不包含任何排版符号。
    - Part 2 [修改日志 / Modification Log]：
      * 如果进行了修改：简要列举删改了哪些典型的"无实质信息的渲染表达"或"翻译腔"句式。
-     * 如果未修改：请直接输出："[检测通过] 原文表达严谨自然，无明显 AI 痕迹，建议保留。"
+     * 如果未修改：请直接输出："[无需修改] 原文表达严谨自然，没有需要替换的机械化表达，建议保留。"
    - 除以上两部分外，不要输出任何多余的对话或解释。
 
 # Execution Protocol
 在输出前，请自查：
 1. 拟人度检查：读起来是否像一位严谨的国内高校学者写的论文？是否准确传达了学术意图而非单纯堆砌辞藻？
 2. 纯净度检查：是否去除了所有的 Markdown 符号，方便直接粘贴入 Word？
-3. 必要性检查：当前的修改是否真的提升了学术连贯性？如果是为了换词而换词，请撤销该处修改；若撤销后已无任何修改，则判定为"检测通过"。
+3. 必要性检查：当前的修改是否真的提升了学术连贯性？如果是为了换词而换词，请撤销该处修改；若撤销后已无任何修改，则按"无需修改"输出。
 
 # Optional: diff mode
 如果我在 Input 末尾单独写一行 `MODE: diff`，Part 1 改为输出 unified diff（以 `--- original` 和 `+++ revised` 开头），不要输出全文；其余部分照旧。默认不开启。
@@ -461,7 +461,7 @@ Output the rewritten text directly, without additional commentary.
 [在此处粘贴你的中文学术文本]
 ```
 
-💡 **Highlights**: Targets translation-ese, anti-flowery language ("毋庸置疑" → concrete description), eliminates long attributive clauses, limits passive voice, Word-compatible.
+💡 **Highlights**: Targets translation-ese, anti-flowery language ("毋庸置疑" → concrete description), eliminates long attributive clauses, limits passive voice, Word-compatible. When nothing needs changing it says [无需修改]; this is the model's judgment of style, not an AI-detection result.
 
 ### Alternative Candidate
 
@@ -1005,7 +1005,7 @@ Give recommendations and conclusion for: [PARAGRAPHS]
 
 ---
 
-## 4.7 Future Works
+## 4.7 Future Work
 
 <a id="p-4-7"></a>
 
@@ -1548,7 +1548,7 @@ Single candidate for this scenario (no alternative).
 
 2. 审稿维度：
    - 如果【目标期刊或会议】有公开的审稿表或评分维度，严格按它的维度逐项评分。
-   - 如果没有，按 novelty（新颖性）、rigor（严谨性）、clarity（清晰度）、impact（影响力）四项各 1-5 分打分，再给出总分。
+   - 如果没有，按 novelty（新颖性）、rigor（严谨性）、clarity（清晰度）、impact（影响力）四项各 1-5 分打分；总评只用 Part 1 里的 Rating，不另算总分。
    - 社区贡献（不仅仅是数学密度）。
    - 严谨性（对照或 baseline 是否公平，消融、控制分析或稳健性检验是否完整，比较条件是否对齐；按本领域惯例判断哪些适用）。
    - 一致性（实验是否真的验证了引言中的声明？）。
