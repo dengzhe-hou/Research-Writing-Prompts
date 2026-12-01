@@ -42,7 +42,7 @@ Plain-text prompts for the {{scenario_count}} writing tasks that come up most of
 
 1. Chinese draft → `1.1` Chinese → English → `2.1` English polish → `6.1` self-review.
 2. Results table → `5.1` experiment analysis → `5.2` figure choice → `4.5` results and discussion.
-3. Reviewer comments → `6.2` point-by-point response → `6.3` cover letter.
+3. Reviewer comments → `6.2` point-by-point response → `6.3` cover letter (say it is a revision).
 
 ## 3. How to use
 

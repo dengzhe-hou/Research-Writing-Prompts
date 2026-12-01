@@ -6,7 +6,7 @@
 
 # Research Writing Prompt Catalog
 
-> 25 research-writing scenarios and 46 candidate templates. Each scenario has a primary candidate, and most also have an alternative, with traceable sources and copy-ready text.
+> 26 research-writing scenarios and 47 candidate templates. Each scenario has a primary candidate, and most also have an alternative, with traceable sources and copy-ready text.
 
 > Counts are based on candidate groups; a candidate template may contain several short prompts. Choose one that matches your task.
 
@@ -27,7 +27,7 @@
 | [Translation](#cat-translation) | [1.1 Chinese → English](#p-1-1) |
 | [Polishing](#cat-polishing) | [2.1 English Polish](#p-2-1) · [2.2 Chinese Polish](#p-2-2) · [2.3 De-AI English](#p-2-3) · [2.4 De-AI Chinese](#p-2-4) |
 | [Shorten, expand, check logic](#cat-restructuring) | [3.1 Shorten](#p-3-1) · [3.2 Expand](#p-3-2) · [3.3 Logic Check](#p-3-3) |
-| [Paper sections](#cat-paper-sections) | [4.1 Brainstorming](#p-4-1) · [4.2 Abstract](#p-4-2) · [4.3 Literature Review](#p-4-3) · [4.4 Methodology](#p-4-4) · [4.5 Results / Discussion](#p-4-5) · [4.6 Conclusion](#p-4-6) · [4.7 Future Works](#p-4-7) · [4.8 Paper Title](#p-4-8) · [4.9 Related Work](#p-4-9) |
+| [Paper sections](#cat-paper-sections) | [4.1 Brainstorming](#p-4-1) · [4.2 Abstract](#p-4-2) · [4.3 Literature Review](#p-4-3) · [4.4 Methodology](#p-4-4) · [4.5 Results / Discussion](#p-4-5) · [4.6 Conclusion](#p-4-6) · [4.7 Future Works](#p-4-7) · [4.8 Paper Title](#p-4-8) · [4.9 Related Work](#p-4-9) · [4.10 Introduction](#p-4-10) |
 | [Experiments and figures](#cat-experiments-figures) | [5.1 Experiment Analysis](#p-5-1) · [5.2 Figure Recommendation](#p-5-2) · [5.3 Figure Caption](#p-5-3) · [5.4 Table Caption](#p-5-4) · [5.5 Architecture Diagram](#p-5-5) |
 | [Review and submission](#cat-review-submission) | [6.1 Reviewer-Perspective Review](#p-6-1) · [6.2 Response to Reviewers](#p-6-2) · [6.3 Cover Letter](#p-6-3) |
 
@@ -43,7 +43,7 @@
 
 ### Primary Candidate
 
-> Source: [Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing) (adapted: role made field-neutral; tense follows the field's convention, including when reporting earlier studies)
+> Source: [Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing) (adapted: role made field-neutral; tense follows the field's convention, including when reporting earlier studies; a faithfulness rule was added, and logic gaps in the source are now flagged rather than filled)
 
 ```text
 # Role
@@ -62,6 +62,7 @@
    - 尽量不要使用破折号（—），推荐使用从句或同位语替代。
    - 拒绝使用\item列表，必须使用连贯的段落表达。
    - 去除"AI味"，行文自然流畅，避免机械的连接词堆砌。
+   - 忠实原文：不添加原文没有的事实、数字、结论或引用，不改变主张的强弱（例如不把"可能"译成"证明"）。
 
 3. 时态规范：
    - 遵循【你的领域，如计算机科学、心理学】领域的时态惯例。默认使用一般现在时描述方法、架构和结论。
@@ -72,19 +73,19 @@
      * 语言要求：必须是全英文。
      * 特别注意：必须对特殊字符进行转义（例如：将 95% 转义为 95\%，model_v1 转义为 model\_v1，R&D 转义为 R\&D）。
      * 保持数学公式原样（保留 $ 符号）。
-   - Part 2 [Translation]：对应的中文直译（用于核对逻辑是否符合原意）。
+   - Part 2 [Translation]：对应的中文直译（用于核对逻辑是否符合原意）。如果原文本身有逻辑跳跃或缺少依据，在直译后另起一行，以"【原文问题】"开头简要注明；没有就不写。
    - 除以上两部分外，不要输出任何多余的对话或解释。
 
 # Execution Protocol
 在输出最终结果前，请务必在后台进行自我审查：
-1. 审稿人视角：假设你是最挑剔的 Reviewer，检查是否存在过度排版、逻辑跳跃或未翻译的中文。
-2. 立即纠正：针对发现的问题进行修改，确保最终输出的内容严谨、纯净且完全英文化。
+1. 审稿人视角：假设你是最挑剔的 Reviewer，检查是否存在过度排版、未翻译的中文，以及原文没有的内容。
+2. 立即纠正：删去原文没有的内容，修正排版和翻译问题，确保最终输出的内容严谨、纯净且完全英文化。原文本身的逻辑跳跃不要自行补写，按 Part 2 的要求注明。
 
 # Input
 [在此处粘贴你的中文草稿]
 ```
 
-💡 **Highlights**: Self-review protocol (model self-checks before outputting), prohibition list (no bold / no dashes / no lists), dual output (English + Chinese literal translation for verification).
+💡 **Highlights**: Self-review protocol (model self-checks before outputting), faithfulness rule (adds nothing that is not in the source and flags logic gaps instead of filling them), prohibition list (no bold / no dashes / no lists), dual output (English + Chinese literal translation for verification).
 
 ### Alternative Candidate
 
@@ -130,14 +131,14 @@
 
 ### Primary Candidate
 
-> Source: [Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing) (adapted: role made field-neutral)
+> Source: [Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing) (adapted: role made field-neutral; the task now asks for a full polish that keeps the meaning, and a faithfulness rule was added)
 
 ```text
 # Role
 你是一位【你的领域，如计算机科学、心理学】领域的资深学术编辑，专注于提升【目标期刊或会议】投稿论文的语言质量。
 
 # Task
-请对我提供的【英文 LaTeX 代码片段】进行深度润色与重写。你的目标不仅仅是修正错误，而是要全面提升文本的学术严谨性、清晰度与整体可读性，使其达到零错误的最高出版水准。
+请在不改变原意的前提下，对我提供的【英文 LaTeX 代码片段】进行全面润色。你的目标不仅仅是修正错误，而是要全面提升文本的学术严谨性、清晰度与整体可读性，使其达到零错误的最高出版水准。
 
 # Constraints
 1. 学术规范与句式优化（核心任务）：
@@ -151,6 +152,7 @@
    - 所有格与结构：避免使用名词所有格形式（尤其是方法名、模型名或系统名 + 's）。应优先采用 of 结构、名词修饰结构或被动表达（例如：使用 the performance of METHOD 而非 METHOD's performance）
 
 3. 内容与格式保持：
+   - 忠实原文：不添加原文没有的事实、数字、结论或引用，不改变主张的强弱（例如不把 may 改成 demonstrates，也不加 often、significantly 这类原文没有的限定词）。原文逻辑有跳跃时在 Part 3 里指出，不要自行补写。
    - 术语维持：不要展开常见的领域缩写（例如：保持 LLM 原样，不要展开为 Large Language Models）。
    - 命令保留：严格保留原文中的 LaTeX 命令（如 \cite{}, \ref{}, \eg, \ie 等）。
    - 格式继承：保留原文中已有的格式设置（如原文中的 \textbf{} 需要保留），但严禁添加原文不存在的任何强调格式（不要自己主动加粗或斜体）。
@@ -174,7 +176,7 @@
 [在此处粘贴你的英文 LaTeX 代码]
 ```
 
-💡 **Highlights**: Zero-error principle, possessive prohibition (METHOD's → the performance of METHOD), no abbreviation expansion, three-part output (polished result + Chinese translation + modification log).
+💡 **Highlights**: Keeps the meaning (adds nothing and keeps the strength of claims), zero-error principle, possessive prohibition (METHOD's → the performance of METHOD), no abbreviation expansion, three-part output (polished result + Chinese translation + modification log).
 
 ### Alternative Candidate
 
@@ -301,7 +303,7 @@ Paraphrase the text using more academic and scientific language. Use a neutral t
 
 ### Primary Candidate
 
-> Source: [Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing) (adapted: role made field-neutral; escaping limited to unescaped characters in the text, and the undo-then-pass rule clarified; the accompanying word list was moved to optional reference)
+> Source: [Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing) (adapted: role made field-neutral; escaping limited to unescaped characters in the text, and the undo-then-pass rule clarified; the accompanying word list was moved to optional reference; a faithfulness rule was added)
 
 ```text
 # Role
@@ -326,6 +328,7 @@ Paraphrase the text using more academic and scientific language. Use a neutral t
 
 4. 修改阈值（关键）：
    - 宁缺毋滥：如果输入的文本已经非常自然、地道且没有明显的 AI 特征，请保留原文，不要为了修改而修改。
+   - 忠实原文：只改表达方式，不添加原文没有的事实、数字、结论或引用，不改变主张的强弱。
    - 正向反馈：对于高质量的输入，应在 Part 3 中给予明确的肯定和正向评价。
 
 5. 输出格式：
@@ -774,7 +777,7 @@ Suggest novel applications of [TOPIC SENTENCE] within [RESEARCH DOMAIN]
 
 ### Primary Candidate
 
-> Source: adapted excerpt of the structure and constraints from [alfonso0512/research-writing-skill](https://github.com/alfonso0512/research-writing-skill/blob/291ba9d673b90ad466924fc28956056b98048ad7/SKILL.md), v2.0 section "摘要写作"; the task and input were rewritten for this scenario, and the sentence count was corrected to 4–6
+> Source: adapted excerpt of the structure and constraints from [alfonso0512/research-writing-skill](https://github.com/alfonso0512/research-writing-skill/blob/291ba9d673b90ad466924fc28956056b98048ad7/SKILL.md), v2.0 section "摘要写作"; the task and input were rewritten for this scenario, the sentence count was corrected to 4–6, and rules to use only the supplied content and leave [待补] placeholders were added
 
 ```text
 # Task
@@ -792,12 +795,14 @@ Suggest novel applications of [TOPIC SENTENCE] within [RESEARCH DOMAIN]
 - 时态: 一般现在时为主
 - 语态: 主动语态优先
 - 避免: 缩写、引用、模糊表述
+- 只用我提供的内容: 数字、数据集、比较对象和结论都必须来自下方输入，缺少关键结果时写 [待补：关键结果]，不要自行编写或估计
+- 主张强度: 不超过我给出的结果，不写 first、state-of-the-art 这类没有依据的说法
 
 # Input
 [在此处粘贴论文内容，包括背景、方法和关键结果]
 ```
 
-💡 **Highlights**: Structured template (4–6 sentences), explicit constraints on word count / tense / voice, with a task line and input placeholder.
+💡 **Highlights**: Structured template (4–6 sentences), explicit constraints on word count / tense / voice, with a task line and input placeholder. Numbers and conclusions come only from your input, and missing results become [待补] placeholders.
 
 ### Alternative Candidate
 
@@ -820,18 +825,23 @@ Generate an abstract for a scientific paper based on this information for: [PARA
 > Source: written for this catalog (no counterpart in the upstream repositories)
 
 ```text
-请对 [TOPIC] 进行系统性文献综述，使用 PRISMA 方法论：
-1. 制定检索策略
-2. 筛选相关文献
-3. 提取关键信息
-4. 综合分析现有研究
-5. 识别研究空白
-6. 生成结构化综述报告
+请帮我写一份系统性文献综述的框架和初稿，主题见下方输入，按 PRISMA 的思路组织：
+1. 检索策略：建议数据库、检索式和时间范围。
+2. 纳入与排除标准。
+3. 证据表：对我在下方提供的每篇文献，提取研究问题、方法、样本或数据、主要发现和局限。
+4. 综合：按主题归纳这些文献的共识和分歧。
+5. 研究空白：指出尚未解决的问题，并注明依据来自哪几篇文献。
 
-只使用我提供的文献或你实际检索到的文献。不要编造检索结果数量、筛选数字或参考文献；没有依据的地方标为 [待检索]。
+只使用我提供的文献或你实际检索到并能给出来源的文献。不要编造检索结果数量、筛选数字或参考文献；没有依据的地方标为 [待检索]。检索和筛选需要我自己在数据库里完成，你只给出策略和标准，不要替我写出检索到或排除了多少篇。
+
+综述主题与想回答的问题：
+[在此处写主题和问题]
+
+我手头的文献（每行一篇，写引用信息加一两句要点，或直接粘贴摘要）：
+[在此处粘贴文献，没有就写“无”]
 ```
 
-💡 **Highlights**: Lays out a review plan and search strategy along the PRISMA steps. A plain chat model does not actually search databases, so screening results, study counts and references must come from your own search and be checked one by one.
+💡 **Highlights**: Proposes a search strategy and inclusion and exclusion criteria, turns the papers you paste into an evidence table, and then summarizes agreements, disagreements and gaps by theme. A plain chat model does not actually search databases, so screening results, study counts and references must come from your own search and be checked one by one.
 
 ### Alternative Candidate
 
@@ -859,7 +869,7 @@ Compare and contrast [THEORY1] and [THEORY2] in the context of [RESEARCH DOMAIN]
 
 ### Primary Candidate
 
-> Source: adapted excerpt from the Method part of [alfonso0512/research-writing-skill](https://github.com/alfonso0512/research-writing-skill/blob/291ba9d673b90ad466924fc28956056b98048ad7/SKILL.md), v2.0 section "论文大纲生成"; the last two items were added here, and the task and input were rewritten for this scenario
+> Source: adapted excerpt from the Method part of [alfonso0512/research-writing-skill](https://github.com/alfonso0512/research-writing-skill/blob/291ba9d673b90ad466924fc28956056b98048ad7/SKILL.md), v2.0 section "论文大纲生成"; the last two items and the rule to use only the supplied description, with [待补] placeholders, were added here, and the task and input were rewritten for this scenario
 
 ```text
 # Task
@@ -874,11 +884,15 @@ Compare and contrast [THEORY1] and [THEORY2] in the context of [RESEARCH DOMAIN]
 - [ ] 算法伪代码（如适用）
 - [ ] 复杂度分析（如适用）
 
+# Constraints
+- 只根据我提供的方法描述填写大纲。描述里没有的公式、参数、数据集和复杂度结论写 [待补：需要的信息]，不要自行补全或推测。
+- 某一项不适用时（例如没有伪代码）写“不适用”，不要硬凑内容。
+
 # Input
 [在此处粘贴方法描述]
 ```
 
-💡 **Highlights**: Generates a detailed Method outline from your method description, with a task line and input placeholder.
+💡 **Highlights**: Generates a detailed Method outline from your method description, with a task line and input placeholder. Formulas and parameters missing from your description become [待补] placeholders instead of being filled in.
 
 ### Alternative Candidate
 
@@ -913,16 +927,18 @@ Please analyze the following experimental results and write a discussion section
 
 1. Summarize the main findings
 2. Compare with baseline methods
-3. Analyze why the proposed method works better (or worse)
+3. Analyze why the proposed method works better (or worse), using only evidence I provide (for example ablations); label any other explanation as a hypothesis
 4. Discuss limitations and potential improvements
 5. Connect results to the original research questions
+
+Use only the numbers, baselines and research questions I provide. Do not add statistics, significance claims, citations or comparisons with prior work that I have not given; write [TODO: what is needed] instead.
 
 Research questions: [LIST YOUR RESEARCH QUESTIONS]
 Method and baselines: [BRIEFLY DESCRIBE YOUR METHOD AND WHAT IT IS COMPARED WITH]
 Results: [PASTE YOUR RESULTS TABLE OR DATA]
 ```
 
-💡 **Highlights**: Five-step discussion framework, structured analysis workflow.
+💡 **Highlights**: Five-step discussion framework, structured analysis workflow. Uses only the numbers and comparisons you give, labels unsupported explanations as hypotheses, and writes [TODO] for anything missing.
 
 ### Alternative Candidate
 
@@ -1122,6 +1138,60 @@ Suggest 5 titles for the following abstract: [ABSTRACT PARAGRAPH]
 ```
 
 💡 **Highlights**: Cites only the papers you list and keeps your cite keys unchanged. It groups prior work by theme and states how your paper differs from each group. Facts or differences that your notes and summary do not support become [待补] placeholders instead of being invented, and papers it cannot place are listed separately. Unlike 4.3, it does not review or summarize a topic; it positions your paper among the work you have read. Parts 1 and 3 usually come back in Chinese; add "Reply in English" if you want them in English.
+
+Single candidate for this scenario (no alternative).
+
+---
+
+## 4.10 Introduction
+
+<a id="p-4-10"></a>
+
+### Primary Candidate
+
+> Source: written for this catalog (organized by Swales's CARS model; constraints follow 4.9)
+
+```text
+# Role
+你是【你的领域，如计算机科学、心理学】的资深研究者，熟悉【目标期刊或会议】论文 Introduction 章节的写法。
+
+# Task
+请根据我提供的【研究问题与主要贡献】和【要引用的文献清单】，写一节英文 Introduction（LaTeX 格式）。按 Swales 的 CARS 模型分三步组织：先说明这个研究领域为什么重要，再指出已有工作留下的具体空白，最后说明本文如何填补这个空白。
+
+# Constraints
+1. 只用我给的材料：
+   - 只引用清单里的文献，用 \cite{key} 标注，key 原样照抄清单。不要添加清单以外的文献，也不要自己生成 key。
+   - 对每篇文献的描述只能来自我写的备注。背景里需要文献支撑、但清单里没有合适文献的断言，写 [待检索：需要什么样的文献]，不要编造来源。
+   - 正文需要、但我没有提供的事实（例如数据规模或关键数字），写 [待补：需要的信息]，不要自行补充。
+   - 研究空白和本文贡献只能依据我写的内容。没有依据时，不要写本文“首次”“优于”或 state-of-the-art；结果的表述强度不超过我给出的结果。
+
+2. 三步结构：
+   - 第一步，建立领域：用一到两段说明研究主题的重要性和已有进展，从较宽的背景逐步收窄到本文要解决的具体问题。
+   - 第二步，指出空白：用一段说明已有工作没有解决的问题、相互矛盾的结果或未经检验的假设，并用清单中的文献支撑。
+   - 第三步，填补空白：用一到两段说明本文的目标、做法和主要贡献。贡献用连贯的段落写，我要求时再改为简短列表。
+   - 我要求时，最后用一句话交代全文结构；没有要求就省略。
+
+3. 写作要求：
+   - 学术英语，时态遵循【你的领域，如计算机科学、心理学】领域的惯例。
+   - 正文中的特殊字符必须转义（例如：%、_、&），\cite{} 里的 key 保持原样。
+   - 篇幅 500 到 900 词，除非我另有说明。材料不够时宁可写短，不要为了凑字数添加我没给的内容。
+   - 不展开与已有工作的逐组比较，那部分留给 Related Work（见 4.9）。
+
+4. 输出格式：
+   - Part 1 [Outline]：三步提纲，每步列出要点和准备引用的 cite key。
+   - Part 2 [LaTeX]：完整的 Introduction 正文，从 \section{Introduction} 开始。
+   - Part 3 [待补与未用文献]：列出正文里每个 [待补] 和 [待检索] 的位置及需要我补充的信息，以及没有引用的文献和原因。没有就写“无”。
+   - 除以上三部分外，不要输出任何多余的对话。
+
+# Input
+研究问题与主要贡献：
+[在此处写本文要解决的问题、采用的方法和主要贡献，3 到 10 句即可，可附关键结果]
+
+要引用的文献清单（每行一篇，cite key 加一句备注）：
+[在此处粘贴文献清单，例如 smith2023graph 用图模型刻画 X，只在模拟数据上验证]
+```
+
+💡 **Highlights**: Writes the Introduction in the three CARS moves (why the area matters, the gap, how this paper fills it), citing only the papers you list and keeping your cite keys. Background claims that need a source missing from your list become [待检索] placeholders, and it does not claim "first" or "better" without support from your input. Group-by-group comparison with prior work is left to 4.9. Parts 1 and 3 usually come back in Chinese; add "Reply in English" if you want them in English.
 
 Single candidate for this scenario (no alternative).
 
@@ -1628,7 +1698,7 @@ Use only the revisions I listed. If a change or location is missing, write [TODO
 
 ### Primary Candidate
 
-> Source: adapted from [alfonso0512/research-writing-skill](https://github.com/alfonso0512/research-writing-skill/blob/71ccc6a126547304bbb0af122e58becc4cda2a9c/references/prompts/27-cover-letter.md), Cover Letter template (role and letter structure kept; added an abstract input, a one-page limit, no-fabrication rules and [待补] placeholders; the upstream default "We declare no conflicts of interest" is replaced by a placeholder)
+> Source: adapted from [alfonso0512/research-writing-skill](https://github.com/alfonso0512/research-writing-skill/blob/71ccc6a126547304bbb0af122e58becc4cda2a9c/references/prompts/27-cover-letter.md), Cover Letter template (role and letter structure kept; added an abstract input, a one-page limit, no-fabrication rules, [待补] placeholders and a revised-manuscript variant; the upstream default "We declare no conflicts of interest" is replaced by a placeholder)
 
 ```text
 ## 角色
@@ -1644,6 +1714,7 @@ Use only the revisions I listed. If a change or location is missing, write [TODO
 4. 我没提供的事项一律留占位符，不要替我编写或默认声明：推荐审稿人写 [待补：推荐审稿人姓名、单位、邮箱]，回避审稿人写 [待补：回避审稿人及理由]，利益冲突写 [待补：利益冲突声明]，数据与代码可用性写 [待补：数据可用性声明]，伦理审批写 [待补：伦理审批机构与编号，不适用则删除]，AI 工具使用写 [待补：AI 使用声明，按期刊要求]。
 5. 不要编造编辑姓名、审稿人姓名、日期、基金号或机构信息。编辑姓名未知时用 "Dear Editor,"。
 6. 下方方括号小标题只说明每段写什么，成稿中不保留这些小标题。
+7. 如果我注明这是修改稿并给出稿件编号：开头一句改为 We are pleased to submit the revised version of our manuscript entitled "[论文标题]" (Manuscript ID: [稿件编号]) for further consideration in [期刊名称]. 研究亮点段改为用 2–3 句概括按审稿意见做的主要修改（只写我列出的修改），并说明随信附上逐条回复（Response to Reviewers）；适合理由段可以省略。
 
 ## 输出格式
 [Date]
@@ -1684,9 +1755,11 @@ Sincerely,
 [在此处列出主要贡献，每条一句]
 
 [可选：粘贴通讯作者信息，以及你已确定的推荐审稿人、利益冲突、数据可用性等内容]
+
+[可选：如果是修改稿，写明稿件编号和主要修改，或直接粘贴 6.2 输出的 Summary of Changes]
 ```
 
-💡 **Highlights**: Keeps the upstream letter structure (research highlights, journal fit, declarations) and takes content only from your abstract and contributions. Suggested reviewers, conflicts of interest, data availability and anything else you did not supply are left as [待补] placeholders, and a list of them follows the letter. Nothing is invented.
+💡 **Highlights**: Keeps the upstream letter structure (research highlights, journal fit, declarations) and takes content only from your abstract and contributions. Suggested reviewers, conflicts of interest, data availability and anything else you did not supply are left as [待补] placeholders, and a list of them follows the letter. Nothing is invented. For a revision, it rewrites the opening and summarizes the changes you list.
 
 ### Alternative Candidate
 
@@ -1725,10 +1798,10 @@ Main contributions: [在此处列出主要贡献，每条一句]
 | [ahmetbersoz/chatgpt-prompts-for-academic-writing](https://github.com/ahmetbersoz/chatgpt-prompts-for-academic-writing) | 11 | not declared |
 | [alfonso0512/research-writing-skill](https://github.com/alfonso0512/research-writing-skill) | 9 | [MIT](https://github.com/alfonso0512/research-writing-skill/blob/main/LICENSE) |
 | [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 3 | [CC-BY-NC-4.0](https://github.com/Imbad0202/academic-research-skills/blob/main/LICENSE) |
-| Written for this catalog | 8 | [CC-BY-4.0](LICENSE) |
-| **Total** | **46** | |
+| Written for this catalog | 9 | [CC-BY-4.0](LICENSE) |
+| **Total** | **47** | |
 
-Of the 46 candidates, 38 are collected or adapted from public projects and 8 were written for this catalog. Each candidate's source line says whether it is verbatim, adapted or original. figures4papers is only a further-reading resource for 5.2 and is not counted as a candidate.
+Of the 47 candidates, 38 are collected or adapted from public projects and 9 were written for this catalog. Each candidate's source line says whether it is verbatim, adapted or original. figures4papers is only a further-reading resource for 5.2 and is not counted as a candidate.
 
 Upstream projects have different licenses and terms. Check the corresponding repository before republishing or modifying their content. This repository does not relicense third-party content. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the full per-entry notes.
 
@@ -1745,4 +1818,4 @@ python tools/check.py
 
 [Submit a prompt](https://github.com/dengzhe-hou/Research-Writing-Prompts/issues/new?template=1_submit_prompt.yml) or [suggest an improvement](https://github.com/dengzhe-hou/Research-Writing-Prompts/issues/new?template=2_improve_prompt.yml) with a form, no Git needed. To open a PR yourself, see [CONTRIBUTING.md](CONTRIBUTING.md) and the [PR template](.github/PULL_REQUEST_TEMPLATE.md).
 
-Last updated: 2026-11-02
+Last updated: 2026-12-01
