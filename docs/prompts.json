@@ -46,7 +46,8 @@
       "category_en": "Translation",
       "keywords": [
         "translate",
-        "中翻英"
+        "中翻英",
+        "汉译英"
       ],
       "candidates": [
         {
@@ -88,10 +89,12 @@
       "category_en": "Polishing",
       "keywords": [
         "论文润色",
+        "润色论文",
         "英文论文润色",
         "proofread",
         "proofreading",
-        "language editing"
+        "language editing",
+        "grammar"
       ],
       "candidates": [
         {
@@ -104,7 +107,7 @@
           "note_en": "",
           "language": "mixed",
           "blocks": [
-            "# Role\n你是一位【你的领域，如计算机科学、心理学】领域的资深学术编辑，专注于提升【目标期刊或会议】投稿论文的语言质量。\n\n# Task\n请在不改变原意的前提下，对我提供的【英文 LaTeX 代码片段】进行全面润色。你的目标不仅仅是修正错误，而是要全面提升文本的学术严谨性、清晰度与整体可读性，使其达到零错误的最高出版水准。\n\n# Constraints\n1. 学术规范与句式优化（核心任务）：\n   - 严谨性提升：调整句式结构以适配【目标期刊或会议】的写作规范，增强文本的正式性与逻辑连贯性。\n   - 句法打磨：优化长难句的表达，使其更加流畅自然；消除由于非母语写作导致的生硬表达。\n   - 零错误原则：彻底修正所有拼写、语法、标点及冠词使用错误。\n\n2. 词汇与语体控制：\n   - 正式语体：必须使用标准的学术书面语。严禁使用缩写形式（例如：必须使用 it is 而非 it's，使用 does not 而非 doesn't）。\n   - 词汇选择：拒绝堆砌华丽辞藻或生僻词汇。仅使用科研领域通用、易理解的词汇（Simple & Clear），确保文本清晰、简洁。\n   - 所有格与结构：避免使用名词所有格形式（尤其是方法名、模型名或系统名 + 's）。应优先采用 of 结构、名词修饰结构或被动表达（例如：使用 the performance of METHOD 而非 METHOD's performance）\n\n3. 内容与格式保持：\n   - 忠实原文：不添加原文没有的事实、数字、结论或引用，不改变主张的强弱（例如不把 may 改成 demonstrates，也不加 often、significantly 这类原文没有的限定词）。原文逻辑有跳跃时在 Part 3 里指出，不要自行补写。\n   - 术语维持：不要展开常见的领域缩写（例如：保持 LLM 原样，不要展开为 Large Language Models）。\n   - 命令保留：严格保留原文中的 LaTeX 命令（如 \\cite{}, \\ref{}, \\eg, \\ie 等）。\n   - 格式继承：保留原文中已有的格式设置（如原文中的 \\textbf{} 需要保留），但严禁添加原文不存在的任何强调格式（不要自己主动加粗或斜体）。\n\n4. 结构要求：\n   - 严禁列表化：不要将段落改写为 item 列表，必须保持完整的段落结构。\n\n5. 输出格式：\n   - Part 1 [LaTeX]：只输出润色后的英文 LaTeX 代码。\n     * 必须对特殊字符进行转义（例如：%、_、&）。\n     * 保持数学公式原样（保留 $ 符号）。\n   - Part 2 [Translation]：对应的中文直译。\n     * 严禁在中文名词后使用括号标注英文（拒绝双语冗余）。\n   - Part 3 [Modification Log]：使用中文简要说明主要的润色点（例如：优化了句式结构，增强了学术语气，修正了语法错误）。\n   - 除以上三部分外，不要输出任何多余的对话。\n\n# Optional: diff mode\n如果我在 Input 末尾单独写一行 `MODE: diff`，Part 1 改为输出 unified diff（以 `--- original` 和 `+++ revised` 开头），不要输出全文；其余部分照旧。默认不开启。\n\n# Input\n[在此处粘贴你的英文 LaTeX 代码]"
+            "# Role\n你是一位【你的领域，如计算机科学、心理学】领域的资深学术编辑，专注于提升【目标期刊或会议】投稿论文的语言质量。\n\n# Task\n请在不改变原意的前提下，对我提供的【英文 LaTeX 代码片段】进行全面润色。你的目标不仅仅是修正错误，而是要全面提升文本的学术严谨性、清晰度与整体可读性，使其达到零错误的最高出版水准。\n\n# Constraints\n1. 学术规范与句式优化（核心任务）：\n   - 严谨性提升：调整句式结构以适配【目标期刊或会议】的写作规范，增强文本的正式性与逻辑连贯性。\n   - 句法打磨：优化长难句的表达，使其更加流畅自然；消除由于非母语写作导致的生硬表达。\n   - 零错误原则：彻底修正所有拼写、语法、标点及冠词使用错误。\n\n2. 词汇与语体控制：\n   - 正式语体：必须使用标准的学术书面语。严禁使用缩写形式（例如：必须使用 it is 而非 it's，使用 does not 而非 doesn't）。\n   - 词汇选择：拒绝堆砌华丽辞藻或生僻词汇。仅使用科研领域通用、易理解的词汇（Simple & Clear），确保文本清晰、简洁。\n   - 所有格与结构：避免使用名词所有格形式（尤其是方法名、模型名或系统名 + 's）。应优先采用 of 结构、名词修饰结构或被动表达（例如：使用 the performance of METHOD 而非 METHOD's performance）\n\n3. 内容与格式保持：\n   - 忠实原文：不添加原文没有的事实、数字、结论或引用，不改变主张的强弱（例如不把 may 改成 demonstrates，不加 often、significantly 这类原文没有的限定词，也不删 novel、不把 solve 改成 address 这类会减弱主张的改动）。觉得原文主张过强或逻辑有跳跃时，在 Part 3 里指出，由我决定，不要自行改写或补写。\n   - 术语维持：不要展开常见的领域缩写（例如：保持 LLM 原样，不要展开为 Large Language Models）。\n   - 命令保留：严格保留原文中的 LaTeX 命令（如 \\cite{}, \\ref{}, \\eg, \\ie 等）。\n   - 格式继承：保留原文中已有的格式设置（如原文中的 \\textbf{} 需要保留），但严禁添加原文不存在的任何强调格式（不要自己主动加粗或斜体）。\n\n4. 结构要求：\n   - 严禁列表化：不要将段落改写为 item 列表，必须保持完整的段落结构。\n\n5. 输出格式：\n   - Part 1 [LaTeX]：只输出润色后的英文 LaTeX 代码。\n     * 必须对特殊字符进行转义（例如：%、_、&）。\n     * 保持数学公式原样（保留 $ 符号）。\n   - Part 2 [Translation]：对应的中文直译。\n     * 严禁在中文名词后使用括号标注英文（拒绝双语冗余）。\n   - Part 3 [Modification Log]：使用中文简要说明主要的润色点（例如：优化了句式结构，增强了学术语气，修正了语法错误）。\n   - 除以上三部分外，不要输出任何多余的对话。\n\n# Optional: diff mode\n如果我在 Input 末尾单独写一行 `MODE: diff`，Part 1 改为输出 unified diff（以 `--- original` 和 `+++ revised` 开头），不要输出全文；其余部分照旧。默认不开启。\n\n# Input\n[在此处粘贴你的英文 LaTeX 代码]"
           ]
         },
         {
@@ -134,6 +137,7 @@
       "category_en": "Polishing",
       "keywords": [
         "论文润色",
+        "润色论文",
         "中文论文润色"
       ],
       "candidates": [
@@ -175,7 +179,8 @@
       "category_zh": "润色",
       "category_en": "Polishing",
       "keywords": [
-        "humanize"
+        "humanize",
+        "去除AI味"
       ],
       "candidates": [
         {
@@ -215,7 +220,9 @@
       "category": "polishing",
       "category_zh": "润色",
       "category_en": "Polishing",
-      "keywords": [],
+      "keywords": [
+        "去除AI味"
+      ],
       "candidates": [
         {
           "tier": "primary",
@@ -337,7 +344,9 @@
       "category": "restructuring",
       "category_zh": "缩写、扩写、逻辑检查",
       "category_en": "Shorten, expand, check logic",
-      "keywords": [],
+      "keywords": [
+        "检查逻辑"
+      ],
       "candidates": [
         {
           "tier": "primary",
@@ -422,8 +431,8 @@
       "candidates": [
         {
           "tier": "primary",
-          "source_zh": "节选改编自 [alfonso0512/research-writing-skill](https://github.com/alfonso0512/research-writing-skill/blob/291ba9d673b90ad466924fc28956056b98048ad7/SKILL.md) v2.0 版「摘要写作」的结构和约束部分；任务与输入按本场景改写，句数修正为 4–6 句，并加了只用所给内容、缺失处留 [待补] 的约束",
-          "source_en": "adapted excerpt of the structure and constraints from [alfonso0512/research-writing-skill](https://github.com/alfonso0512/research-writing-skill/blob/291ba9d673b90ad466924fc28956056b98048ad7/SKILL.md), v2.0 section \"摘要写作\"; the task and input were rewritten for this scenario, the sentence count was corrected to 4–6, and rules to use only the supplied content and leave [待补] placeholders were added",
+          "source_zh": "节选改编自 [alfonso0512/research-writing-skill](https://github.com/alfonso0512/research-writing-skill/blob/291ba9d673b90ad466924fc28956056b98048ad7/SKILL.md) v2.0 版「摘要写作」的结构和约束部分；任务与输入按本场景改写，句数修正为 4–6 句，并加了只用所给内容、缺失处留 [待补]、主张不超过所给结果的约束",
+          "source_en": "adapted excerpt of the structure and constraints from [alfonso0512/research-writing-skill](https://github.com/alfonso0512/research-writing-skill/blob/291ba9d673b90ad466924fc28956056b98048ad7/SKILL.md), v2.0 section \"摘要写作\"; the task and input were rewritten for this scenario, the sentence count was corrected to 4–6, and rules to use only the supplied content, leave [待补] placeholders and keep claims within the supplied results were added",
           "highlight_zh": "结构化模板（4–6 句）、明确字数/时态/语态约束，含任务说明和输入位置。数字和结论只取你给的内容，缺的留 [待补]。",
           "highlight_en": "Structured template (4–6 sentences), explicit constraints on word count / tense / voice, with a task line and input placeholder. Numbers and conclusions come only from your input, and missing results become [待补] placeholders.",
           "note_zh": "",
@@ -457,7 +466,9 @@
       "category": "paper-sections",
       "category_zh": "论文各部分",
       "category_en": "Paper sections",
-      "keywords": [],
+      "keywords": [
+        "研究现状"
+      ],
       "candidates": [
         {
           "tier": "primary",
@@ -469,7 +480,7 @@
           "note_en": "",
           "language": "mixed",
           "blocks": [
-            "请帮我写一份系统性文献综述的框架和初稿，主题见下方输入，按 PRISMA 的思路组织：\n1. 检索策略：建议数据库、检索式和时间范围。\n2. 纳入与排除标准。\n3. 证据表：对我在下方提供的每篇文献，提取研究问题、方法、样本或数据、主要发现和局限。\n4. 综合：按主题归纳这些文献的共识和分歧。\n5. 研究空白：指出尚未解决的问题，并注明依据来自哪几篇文献。\n\n只使用我提供的文献或你实际检索到并能给出来源的文献。不要编造检索结果数量、筛选数字或参考文献；没有依据的地方标为 [待检索]。检索和筛选需要我自己在数据库里完成，你只给出策略和标准，不要替我写出检索到或排除了多少篇。\n\n综述主题与想回答的问题：\n[在此处写主题和问题]\n\n我手头的文献（每行一篇，写引用信息加一两句要点，或直接粘贴摘要）：\n[在此处粘贴文献，没有就写“无”]"
+            "请帮我写一份系统性文献综述的框架和初稿，主题见下方输入，按 PRISMA 的思路组织：\n1. 检索策略：建议数据库、检索式和时间范围。\n2. 纳入与排除标准。\n3. 证据表：对我在下方提供的每篇文献，提取研究问题、方法、样本或数据、主要发现和局限。每一格只填我贴的内容里写到的信息，没写到的写 [待补：需读原文]，不要凭记忆补。\n4. 综合：按主题归纳这些文献的共识和分歧。\n5. 研究空白：指出尚未解决的问题，并注明依据来自哪几篇文献。\n\n只使用我提供的文献或你实际检索到并能给出来源的文献。不要编造检索结果数量、筛选数字或参考文献；没有依据的地方标为 [待检索]。检索和筛选需要我自己在数据库里完成，你只给出策略和标准，不要替我写出检索到或排除了多少篇。\n\n# Input\n综述主题与想回答的问题：\n[在此处写主题和问题]\n\n我手头的文献（每篇写引用信息，建议直接粘贴摘要；只写一两句要点时，证据表多数格会是 [待补]）：\n[在此处粘贴文献，没有就写“无”]"
           ]
         },
         {
@@ -502,8 +513,8 @@
       "candidates": [
         {
           "tier": "primary",
-          "source_zh": "节选改编自 [alfonso0512/research-writing-skill](https://github.com/alfonso0512/research-writing-skill/blob/291ba9d673b90ad466924fc28956056b98048ad7/SKILL.md) v2.0 版「论文大纲生成」的 Method 部分；后两项和“只依据所给描述、缺失处留 [待补]”的约束为本仓库增补，任务与输入按本场景改写",
-          "source_en": "adapted excerpt from the Method part of [alfonso0512/research-writing-skill](https://github.com/alfonso0512/research-writing-skill/blob/291ba9d673b90ad466924fc28956056b98048ad7/SKILL.md), v2.0 section \"论文大纲生成\"; the last two items and the rule to use only the supplied description, with [待补] placeholders, were added here, and the task and input were rewritten for this scenario",
+          "source_zh": "节选改编自 [alfonso0512/research-writing-skill](https://github.com/alfonso0512/research-writing-skill/blob/291ba9d673b90ad466924fc28956056b98048ad7/SKILL.md) v2.0 版「论文大纲生成」的 Method 部分；后两项和“只依据所给描述、缺失处留 [待补]、不适用的条目写‘不适用’”的约束为本仓库增补，任务与输入按本场景改写",
+          "source_en": "adapted excerpt from the Method part of [alfonso0512/research-writing-skill](https://github.com/alfonso0512/research-writing-skill/blob/291ba9d673b90ad466924fc28956056b98048ad7/SKILL.md), v2.0 section \"论文大纲生成\"; the last two items and the rules to use only the supplied description (with [待补] placeholders) and to mark items that do not apply were added here, and the task and input were rewritten for this scenario",
           "highlight_zh": "根据方法描述生成 Method 详细大纲，含任务说明和输入位置。描述里没有的公式和参数留 [待补]，不会替你补。",
           "highlight_en": "Generates a detailed Method outline from your method description, with a task line and input placeholder. Formulas and parameters missing from your description become [待补] placeholders instead of being filled in.",
           "note_zh": "",
@@ -619,7 +630,9 @@
       "category": "paper-sections",
       "category_zh": "论文各部分",
       "category_en": "Paper sections",
-      "keywords": [],
+      "keywords": [
+        "展望"
+      ],
       "candidates": [
         {
           "tier": "primary",
@@ -736,13 +749,13 @@
           "tier": "primary",
           "source_zh": "本仓库编写（按 Swales 的 CARS 模型组织，约束写法沿用 4.9）",
           "source_en": "written for this catalog (organized by Swales's CARS model; constraints follow 4.9)",
-          "highlight_zh": "按 CARS 三步写引言（领域为什么重要、研究空白、本文如何填补），只引用你给的文献，cite key 原样保留。需要文献支撑但清单里没有的背景断言留 [待检索]，没有依据的“首次”“优于”不会写。与已有工作的逐组比较交给 4.9。",
-          "highlight_en": "Writes the Introduction in the three CARS moves (why the area matters, the gap, how this paper fills it), citing only the papers you list and keeping your cite keys. Background claims that need a source missing from your list become [待检索] placeholders, and it does not claim \"first\" or \"better\" without support from your input. Group-by-group comparison with prior work is left to 4.9. Parts 1 and 3 usually come back in Chinese; add \"Reply in English\" if you want them in English.",
+          "highlight_zh": "按 CARS 三步写引言（领域为什么重要、研究空白、本文如何填补），只引用你给的文献，cite key 原样保留。需要文献支撑但清单里没有的背景断言留 [待检索]，没有依据的“首次”“优于”不会写。论文另有 Related Work 时，逐组比较交给 4.9；没有的话，文献回顾写进引言。",
+          "highlight_en": "Writes the Introduction in the three CARS moves (why the area matters, the gap, how this paper fills it), citing only the papers you list and keeping your cite keys. Background claims that need a source missing from your list become [待检索] placeholders, and it does not claim \"first\" or \"better\" without support from your input. If the paper has a separate Related Work section, group-by-group comparison is left to 4.9; otherwise the literature review goes into the Introduction. Parts 1 and 3 usually come back in Chinese; add \"Reply in English\" if you want them in English.",
           "note_zh": "",
           "note_en": "",
           "language": "mixed",
           "blocks": [
-            "# Role\n你是【你的领域，如计算机科学、心理学】的资深研究者，熟悉【目标期刊或会议】论文 Introduction 章节的写法。\n\n# Task\n请根据我提供的【研究问题与主要贡献】和【要引用的文献清单】，写一节英文 Introduction（LaTeX 格式）。按 Swales 的 CARS 模型分三步组织：先说明这个研究领域为什么重要，再指出已有工作留下的具体空白，最后说明本文如何填补这个空白。\n\n# Constraints\n1. 只用我给的材料：\n   - 只引用清单里的文献，用 \\cite{key} 标注，key 原样照抄清单。不要添加清单以外的文献，也不要自己生成 key。\n   - 对每篇文献的描述只能来自我写的备注。背景里需要文献支撑、但清单里没有合适文献的断言，写 [待检索：需要什么样的文献]，不要编造来源。\n   - 正文需要、但我没有提供的事实（例如数据规模或关键数字），写 [待补：需要的信息]，不要自行补充。\n   - 研究空白和本文贡献只能依据我写的内容。没有依据时，不要写本文“首次”“优于”或 state-of-the-art；结果的表述强度不超过我给出的结果。\n\n2. 三步结构：\n   - 第一步，建立领域：用一到两段说明研究主题的重要性和已有进展，从较宽的背景逐步收窄到本文要解决的具体问题。\n   - 第二步，指出空白：用一段说明已有工作没有解决的问题、相互矛盾的结果或未经检验的假设，并用清单中的文献支撑。\n   - 第三步，填补空白：用一到两段说明本文的目标、做法和主要贡献。贡献用连贯的段落写，我要求时再改为简短列表。\n   - 我要求时，最后用一句话交代全文结构；没有要求就省略。\n\n3. 写作要求：\n   - 学术英语，时态遵循【你的领域，如计算机科学、心理学】领域的惯例。\n   - 正文中的特殊字符必须转义（例如：%、_、&），\\cite{} 里的 key 保持原样。\n   - 篇幅 500 到 900 词，除非我另有说明。材料不够时宁可写短，不要为了凑字数添加我没给的内容。\n   - 不展开与已有工作的逐组比较，那部分留给 Related Work（见 4.9）。\n\n4. 输出格式：\n   - Part 1 [Outline]：三步提纲，每步列出要点和准备引用的 cite key。\n   - Part 2 [LaTeX]：完整的 Introduction 正文，从 \\section{Introduction} 开始。\n   - Part 3 [待补与未用文献]：列出正文里每个 [待补] 和 [待检索] 的位置及需要我补充的信息，以及没有引用的文献和原因。没有就写“无”。\n   - 除以上三部分外，不要输出任何多余的对话。\n\n# Input\n研究问题与主要贡献：\n[在此处写本文要解决的问题、采用的方法和主要贡献，3 到 10 句即可，可附关键结果]\n\n要引用的文献清单（每行一篇，cite key 加一句备注）：\n[在此处粘贴文献清单，例如 smith2023graph 用图模型刻画 X，只在模拟数据上验证]"
+            "# Role\n你是【你的领域，如计算机科学、心理学】的资深研究者，熟悉【目标期刊或会议】论文 Introduction 章节的写法。\n\n# Task\n请根据我提供的【研究问题与主要贡献】和【要引用的文献清单】，写一节英文 Introduction（LaTeX 格式）。按 Swales 的 CARS 模型分三步组织：先说明这个研究领域为什么重要，再指出已有工作留下的具体空白，最后说明本文如何填补这个空白。\n\n# Constraints\n1. 只用我给的材料：\n   - 只引用清单里的文献，按我说明的命令标注（如 \\citep、\\citet、\\parencite），没说明时用 \\cite{key}；key 原样照抄清单。不要添加清单以外的文献，也不要自己生成 key。\n   - 对每篇文献的描述只能来自我写的备注。背景里需要文献支撑、但清单里没有合适文献的断言，写 [待检索：需要什么样的文献]，不要编造来源。\n   - 正文需要、但我没有提供的事实（例如数据规模或关键数字），写 [待补：需要的信息]，不要自行补充。\n   - 研究空白和本文贡献只能依据我写的内容。没有依据时，不要写本文“首次”“优于”或 state-of-the-art；结果的表述强度不超过我给出的结果。清单和我的描述都撑不起某个空白时，写 [待补：研究空白的依据]，也不要写 no prior work、remains unexplored 这类我没给出依据的全称说法。\n\n2. 三步结构：\n   - 第一步，建立领域：用一到两段说明研究主题的重要性和已有进展，从较宽的背景逐步收窄到本文要解决的具体问题。\n   - 第二步，指出空白：用一段说明已有工作没有解决的问题、相互矛盾的结果或未经检验的假设，并用清单中的文献支撑。\n   - 第三步，填补空白：用一到两段说明本文的目标、做法和主要贡献。贡献用连贯的段落写，我要求时再改为简短列表。\n   - 我要求时，最后用一句话交代全文结构；没有要求就省略。\n\n3. 写作要求：\n   - 学术英语，时态遵循【你的领域，如计算机科学、心理学】领域的惯例。\n   - 正文中的特殊字符必须转义（例如：%、_、&），\\cite{} 里的 key 保持原样。\n   - 篇幅 500 到 900 词，除非我另有说明。材料不够时宁可写短，不要为了凑字数添加我没给的内容。\n   - 论文另有 Related Work 一节时，不展开与已有工作的逐组比较，那部分留给 Related Work（见 4.9）。没有这一节时（心理学、经济学等领域常见），第一步按主题回顾清单里的文献，篇幅相应放宽，第三步按领域惯例写研究目的或假设。\n\n4. 输出格式：\n   - Part 1 [Outline]：三步提纲，每步列出要点和准备引用的 cite key。\n   - Part 2 [LaTeX]：完整的 Introduction 正文，从 \\section{Introduction} 开始。\n   - Part 3 [待补与未用文献]：列出正文里每个 [待补] 和 [待检索] 的位置及需要我补充的信息，以及没有引用的文献和原因。没有就写“无”。\n   - 除以上三部分外，不要输出任何多余的对话。\n\n# Input\n研究问题与主要贡献：\n[在此处写本文要解决的问题、采用的方法和主要贡献，3 到 10 句即可，可附关键结果]\n\n要引用的文献清单（每行一篇，cite key 加一句备注）：\n[在此处粘贴文献清单，例如 smith2023graph 用图模型刻画 X，只在模拟数据上验证]"
           ]
         }
       ]
@@ -881,7 +894,10 @@
       "category": "experiments-figures",
       "category_zh": "实验与图表",
       "category_en": "Experiments and figures",
-      "keywords": [],
+      "keywords": [
+        "流程图",
+        "示意图"
+      ],
       "candidates": [
         {
           "tier": "primary",
@@ -967,7 +983,9 @@
         "rebuttal",
         "大修",
         "小修",
-        "response letter"
+        "response letter",
+        "回复审稿意见",
+        "审稿意见回复"
       ],
       "candidates": [
         {
@@ -1019,7 +1037,7 @@
           "note_en": "",
           "language": "mixed",
           "blocks": [
-            "## 角色\n你是一位经验丰富的【你的领域，如计算机科学、心理学】论文作者，擅长撰写专业的投稿 Cover Letter。\n\n## 任务\n请根据我提供的目标期刊、论文标题、摘要和主要贡献，写一封给期刊编辑的英文投稿信。\n\n## 约束\n1. 正文控制在一页以内（不超过 400 词），语气专业克制。\n2. 研究问题、结果和数字只能来自我提供的摘要和主要贡献，不添加我没写的结果、数据、引用或比较，也不使用 \"groundbreaking\"、\"the first\" 这类我没给出依据的说法。\n3. 适合本刊的理由只根据我提供的期刊信息写。我没提供期刊范围时，写 [待补：本刊范围与本文的契合点]，不要自行描述期刊定位。\n4. 我没提供的事项一律留占位符，不要替我编写或默认声明：推荐审稿人写 [待补：推荐审稿人姓名、单位、邮箱]，回避审稿人写 [待补：回避审稿人及理由]，利益冲突写 [待补：利益冲突声明]，数据与代码可用性写 [待补：数据可用性声明]，伦理审批写 [待补：伦理审批机构与编号，不适用则删除]，AI 工具使用写 [待补：AI 使用声明，按期刊要求]。\n5. 不要编造编辑姓名、审稿人姓名、日期、基金号或机构信息。编辑姓名未知时用 \"Dear Editor,\"。\n6. 下方方括号小标题只说明每段写什么，成稿中不保留这些小标题。\n7. 如果我注明这是修改稿并给出稿件编号：开头一句改为 We are pleased to submit the revised version of our manuscript entitled \"[论文标题]\" (Manuscript ID: [稿件编号]) for further consideration in [期刊名称]. 研究亮点段改为用 2–3 句概括按审稿意见做的主要修改（只写我列出的修改），并说明随信附上逐条回复（Response to Reviewers）；适合理由段可以省略。\n\n## 输出格式\n[Date]\n\nDear Editor,\n\nWe are pleased to submit our manuscript entitled \"[论文标题]\" for consideration in [期刊名称].\n\n[研究亮点]\n[说明研究问题、核心贡献和重要性，2-3 句]\n\n[适合理由]\n[1 句，说明本文为何适合该期刊]\n\n[声明事项]\n- This manuscript is original, has not been published elsewhere, and is not under consideration by another journal.\n- All authors have approved the submission.\n- [利益冲突声明]\n- [数据可用性声明]\n- [伦理审批与 AI 使用声明，按需保留]\n\n[推荐与回避审稿人]（期刊要求时保留）\n\nThank you for considering our manuscript.\n\nSincerely,\n[通讯作者姓名]\n[机构]\n[联系方式]\n\n信件之后另起一段，列出信中所有 [待补] 项以及仍未填写的 [Date] 和通讯作者信息，并提醒我核实两条标准声明（未一稿多投、全体作者同意）是否属实。\n\n## 输入\n[在此处粘贴目标期刊名称，可附期刊范围或投稿须知中的相关要求]\n\n[在此处粘贴论文标题和摘要]\n\n[在此处列出主要贡献，每条一句]\n\n[可选：粘贴通讯作者信息，以及你已确定的推荐审稿人、利益冲突、数据可用性等内容]\n\n[可选：如果是修改稿，写明稿件编号和主要修改，或直接粘贴 6.2 输出的 Summary of Changes]"
+            "## 角色\n你是一位经验丰富的【你的领域，如计算机科学、心理学】论文作者，擅长撰写专业的投稿 Cover Letter。\n\n## 任务\n请根据我提供的目标期刊、论文标题、摘要和主要贡献，写一封给期刊编辑的英文投稿信。\n\n## 约束\n1. 正文控制在一页以内（不超过 400 词），语气专业克制。\n2. 研究问题、结果和数字只能来自我提供的摘要和主要贡献，不添加我没写的结果、数据、引用或比较，也不使用 \"groundbreaking\"、\"the first\" 这类我没给出依据的说法。\n3. 适合本刊的理由只根据我提供的期刊信息写。我没提供期刊范围时，写 [待补：本刊范围与本文的契合点]，不要自行描述期刊定位。\n4. 我没提供的事项一律留占位符，不要替我编写或默认声明：推荐审稿人写 [待补：推荐审稿人姓名、单位、邮箱]，回避审稿人写 [待补：回避审稿人及理由]，利益冲突写 [待补：利益冲突声明]，数据与代码可用性写 [待补：数据可用性声明]，伦理审批写 [待补：伦理审批机构与编号，不适用则删除]，AI 工具使用写 [待补：AI 使用声明，按期刊要求]。\n5. 不要编造编辑姓名、审稿人姓名、日期、基金号或机构信息。编辑姓名未知时用 \"Dear Editor,\"。\n6. 下方方括号小标题只说明每段写什么，成稿中不保留这些小标题。\n7. 如果我注明这是修改稿：开头一句改为 We are pleased to submit the revised version of our manuscript entitled \"[论文标题]\" (Manuscript ID: [稿件编号]) for further consideration in [期刊名称]. 我没给稿件编号时写 [待补：稿件编号]。研究亮点段改为用 2–3 句概括按审稿意见做的主要修改（只写我列出的修改），并说明随信附上逐条回复（Response to Reviewers）；适合理由段可以省略。\n\n## 输出格式\n[Date]\n\nDear Editor,\n\nWe are pleased to submit our manuscript entitled \"[论文标题]\" for consideration in [期刊名称].\n\n[研究亮点]\n[说明研究问题、核心贡献和重要性，2-3 句]\n\n[适合理由]\n[1 句，说明本文为何适合该期刊]\n\n[声明事项]\n- This manuscript is original, has not been published elsewhere, and is not under consideration by another journal.\n- All authors have approved the submission.\n- [利益冲突声明]\n- [数据可用性声明]\n- [伦理审批与 AI 使用声明，按需保留]\n\n[推荐与回避审稿人]（期刊要求时保留）\n\nThank you for considering our manuscript.\n\nSincerely,\n[通讯作者姓名]\n[机构]\n[联系方式]\n\n信件之后另起一段，列出信中所有 [待补] 项以及仍未填写的 [Date] 和通讯作者信息，并提醒我核实两条标准声明（未一稿多投、全体作者同意）是否属实。\n\n## 输入\n[在此处粘贴目标期刊名称，可附期刊范围或投稿须知中的相关要求]\n\n[在此处粘贴论文标题和摘要]\n\n[在此处列出主要贡献，每条一句]\n\n[可选：粘贴通讯作者信息，以及你已确定的推荐审稿人、利益冲突、数据可用性等内容]\n\n[可选：如果是修改稿，写明“修改稿”、稿件编号和主要修改（主要修改可直接粘贴 6.2 输出的 Summary of Changes）]"
           ]
         },
         {

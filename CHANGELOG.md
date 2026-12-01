@@ -22,7 +22,8 @@ versioned as a whole; individual prompts keep stable numeric IDs.
 
 - 4.10 Introduction, written for this catalog. It follows Swales's CARS
   moves, cites only the papers you list, and leaves [待检索] where a
-  background claim needs a source you did not give.
+  background claim needs a source you did not give. It works whether or
+  not the paper has a separate Related Work section.
 - Bilingual issue forms for submitting a new prompt and for suggesting an
   improvement to an existing one; only four fields are required to submit.
   Submit links in both READMEs, both catalogs and the web version.
@@ -39,12 +40,14 @@ versioned as a whole; individual prompts keep stable numeric IDs.
   [TODO] where something is missing.
 - 4.3 asks for a search strategy, inclusion and exclusion criteria and an
   evidence table built from the papers you paste, and now has a place to
-  paste them.
+  paste them. Cells that the pasted text does not cover are left as [待补].
 - 6.3 has a revised-manuscript variant, and the third common path in both
   READMEs says to mark the letter as a revision.
 - The 2.1 and 5.1 examples no longer make the mistakes they warn about.
-  The 2.1 output no longer adds "often", and the 5.1 output says which
-  baseline its parameter comparison refers to.
+  The 2.1 output no longer adds "often" and keeps "novel" and "solve" for
+  the author to judge. The 5.1 output says which baseline its parameter
+  comparison refers to, and its Chinese translation no longer overstates
+  the ablation result.
 - Redesigned the static site after the [Look et al.](https://looketal.com)
   Vermilion Editorial Rail reference: warm paper and dot grid, a fixed
   contents rail, Source Serif 4 / Noto Serif SC headings, vermilion accents,

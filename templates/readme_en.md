@@ -64,7 +64,7 @@ Plain-text prompts for the {{scenario_count}} writing tasks that come up most of
 ## 5. Examples and evaluation
 
 - [1.1 Chinese → English: input, output and back-translation check](examples/1.1-zh-en.md)
-- [2.1 English polish: a minimal-edit example](examples/2.1-en-polish.md)
+- [2.1 English polish: change the language, not the meaning](examples/2.1-en-polish.md)
 - [5.1 Experiment analysis: numbers must match the table](examples/5.1-results.md)
 - [Evaluation protocol and rubric](eval/README.md): fixed cases, four dimensions, a multi-model script you can run
 - [Evaluation results](eval/results/README.md): protocol and cases only; no multi-model baseline has been published yet
@@ -77,7 +77,7 @@ Plain-text prompts for the {{scenario_count}} writing tasks that come up most of
 - `1.1` uses the present tense for methods and conclusions by default. Fields such as psychology report their own methods and results in the past tense; the prompt says to follow the field's convention, and you can adjust it further.
 - The primary candidate for `4.x` is the structured version; the alternative is the original one-line quick version. When time is short, draft with the one-liner, then switch to the structured version for constraints.
 - `5.5` now returns two parts: a layout spec (modules, arrows, labels) and an image-model prompt. When the figure contains a lot of text or must be exact, use a vector tool such as [figures4papers](https://github.com/ChenLiu-1996/figures4papers).
-- `4.9`, `5.2`, `5.3` and `5.4` have a single candidate; no alternative is missing.
+- `4.9`, `4.10`, `5.2`, `5.3` and `5.4` have a single candidate; no alternative is missing.
 - The field and venue placeholders are not decoration. Replacing them changes the output noticeably.
 
 ## 7. Skills for multi-step work

@@ -16,7 +16,7 @@
 
 > **How to choose**: the primary candidate for `4.x` is the structured version and the alternative is the original one-line quick version. `2.x` and `3.x` support adding `MODE: diff` at the end of the input to get a unified diff instead of a full rewrite.
 
-> **Language**: most prompt texts are in Chinese, and some ask the model to reply in Chinese. The `3.3` and `6.1` primary candidates reply entirely in Chinese; `5.2` has a Chinese output template; `1.1`, `2.1`, `2.3`, `3.1`, `3.2` and `5.1` add a Chinese translation or change log; `4.8` explains its English titles in Chinese; `4.9` writes the section in English but returns its grouping table and placeholders in Chinese; `5.3` and `5.4` expect a Chinese description as input. For English-only output, edit the output lines (change 中文 to English, or delete the Part you do not need), or add a line such as `Reply in English` at the end.
+> **Language**: most prompt texts are in Chinese, and some ask the model to reply in Chinese. The `3.3` and `6.1` primary candidates reply entirely in Chinese; `5.2` has a Chinese output template; `1.1`, `2.1`, `2.3`, `3.1`, `3.2` and `5.1` add a Chinese translation or change log; `4.8` explains its English titles in Chinese; `4.9` and `4.10` write the section in English but return their grouping table or outline and placeholders in Chinese; `5.3` and `5.4` expect a Chinese description as input. For English-only output, edit the output lines (change 中文 to English, or delete the Part you do not need), or add a line such as `Reply in English` at the end.
 
 ---
 

@@ -16,7 +16,7 @@
 
 > **How to choose**: the primary candidate for `4.x` is the structured version and the alternative is the original one-line quick version. `2.x` and `3.x` support adding `MODE: diff` at the end of the input to get a unified diff instead of a full rewrite.
 
-> **Language**: most prompt texts are in Chinese, and some ask the model to reply in Chinese. The `3.3` and `6.1` primary candidates reply entirely in Chinese; `5.2` has a Chinese output template; `1.1`, `2.1`, `2.3`, `3.1`, `3.2` and `5.1` add a Chinese translation or change log; `4.8` explains its English titles in Chinese; `4.9` writes the section in English but returns its grouping table and placeholders in Chinese; `5.3` and `5.4` expect a Chinese description as input. For English-only output, edit the output lines (change 中文 to English, or delete the Part you do not need), or add a line such as `Reply in English` at the end.
+> **Language**: most prompt texts are in Chinese, and some ask the model to reply in Chinese. The `3.3` and `6.1` primary candidates reply entirely in Chinese; `5.2` has a Chinese output template; `1.1`, `2.1`, `2.3`, `3.1`, `3.2` and `5.1` add a Chinese translation or change log; `4.8` explains its English titles in Chinese; `4.9` and `4.10` write the section in English but return their grouping table or outline and placeholders in Chinese; `5.3` and `5.4` expect a Chinese description as input. For English-only output, edit the output lines (change 中文 to English, or delete the Part you do not need), or add a line such as `Reply in English` at the end.
 
 ---
 
@@ -152,7 +152,7 @@
    - 所有格与结构：避免使用名词所有格形式（尤其是方法名、模型名或系统名 + 's）。应优先采用 of 结构、名词修饰结构或被动表达（例如：使用 the performance of METHOD 而非 METHOD's performance）
 
 3. 内容与格式保持：
-   - 忠实原文：不添加原文没有的事实、数字、结论或引用，不改变主张的强弱（例如不把 may 改成 demonstrates，也不加 often、significantly 这类原文没有的限定词）。原文逻辑有跳跃时在 Part 3 里指出，不要自行补写。
+   - 忠实原文：不添加原文没有的事实、数字、结论或引用，不改变主张的强弱（例如不把 may 改成 demonstrates，不加 often、significantly 这类原文没有的限定词，也不删 novel、不把 solve 改成 address 这类会减弱主张的改动）。觉得原文主张过强或逻辑有跳跃时，在 Part 3 里指出，由我决定，不要自行改写或补写。
    - 术语维持：不要展开常见的领域缩写（例如：保持 LLM 原样，不要展开为 Large Language Models）。
    - 命令保留：严格保留原文中的 LaTeX 命令（如 \cite{}, \ref{}, \eg, \ie 等）。
    - 格式继承：保留原文中已有的格式设置（如原文中的 \textbf{} 需要保留），但严禁添加原文不存在的任何强调格式（不要自己主动加粗或斜体）。
@@ -777,7 +777,7 @@ Suggest novel applications of [TOPIC SENTENCE] within [RESEARCH DOMAIN]
 
 ### Primary Candidate
 
-> Source: adapted excerpt of the structure and constraints from [alfonso0512/research-writing-skill](https://github.com/alfonso0512/research-writing-skill/blob/291ba9d673b90ad466924fc28956056b98048ad7/SKILL.md), v2.0 section "摘要写作"; the task and input were rewritten for this scenario, the sentence count was corrected to 4–6, and rules to use only the supplied content and leave [待补] placeholders were added
+> Source: adapted excerpt of the structure and constraints from [alfonso0512/research-writing-skill](https://github.com/alfonso0512/research-writing-skill/blob/291ba9d673b90ad466924fc28956056b98048ad7/SKILL.md), v2.0 section "摘要写作"; the task and input were rewritten for this scenario, the sentence count was corrected to 4–6, and rules to use only the supplied content, leave [待补] placeholders and keep claims within the supplied results were added
 
 ```text
 # Task
@@ -828,16 +828,17 @@ Generate an abstract for a scientific paper based on this information for: [PARA
 请帮我写一份系统性文献综述的框架和初稿，主题见下方输入，按 PRISMA 的思路组织：
 1. 检索策略：建议数据库、检索式和时间范围。
 2. 纳入与排除标准。
-3. 证据表：对我在下方提供的每篇文献，提取研究问题、方法、样本或数据、主要发现和局限。
+3. 证据表：对我在下方提供的每篇文献，提取研究问题、方法、样本或数据、主要发现和局限。每一格只填我贴的内容里写到的信息，没写到的写 [待补：需读原文]，不要凭记忆补。
 4. 综合：按主题归纳这些文献的共识和分歧。
 5. 研究空白：指出尚未解决的问题，并注明依据来自哪几篇文献。
 
 只使用我提供的文献或你实际检索到并能给出来源的文献。不要编造检索结果数量、筛选数字或参考文献；没有依据的地方标为 [待检索]。检索和筛选需要我自己在数据库里完成，你只给出策略和标准，不要替我写出检索到或排除了多少篇。
 
+# Input
 综述主题与想回答的问题：
 [在此处写主题和问题]
 
-我手头的文献（每行一篇，写引用信息加一两句要点，或直接粘贴摘要）：
+我手头的文献（每篇写引用信息，建议直接粘贴摘要；只写一两句要点时，证据表多数格会是 [待补]）：
 [在此处粘贴文献，没有就写“无”]
 ```
 
@@ -869,7 +870,7 @@ Compare and contrast [THEORY1] and [THEORY2] in the context of [RESEARCH DOMAIN]
 
 ### Primary Candidate
 
-> Source: adapted excerpt from the Method part of [alfonso0512/research-writing-skill](https://github.com/alfonso0512/research-writing-skill/blob/291ba9d673b90ad466924fc28956056b98048ad7/SKILL.md), v2.0 section "论文大纲生成"; the last two items and the rule to use only the supplied description, with [待补] placeholders, were added here, and the task and input were rewritten for this scenario
+> Source: adapted excerpt from the Method part of [alfonso0512/research-writing-skill](https://github.com/alfonso0512/research-writing-skill/blob/291ba9d673b90ad466924fc28956056b98048ad7/SKILL.md), v2.0 section "论文大纲生成"; the last two items and the rules to use only the supplied description (with [待补] placeholders) and to mark items that do not apply were added here, and the task and input were rewritten for this scenario
 
 ```text
 # Task
@@ -1160,10 +1161,10 @@ Single candidate for this scenario (no alternative).
 
 # Constraints
 1. 只用我给的材料：
-   - 只引用清单里的文献，用 \cite{key} 标注，key 原样照抄清单。不要添加清单以外的文献，也不要自己生成 key。
+   - 只引用清单里的文献，按我说明的命令标注（如 \citep、\citet、\parencite），没说明时用 \cite{key}；key 原样照抄清单。不要添加清单以外的文献，也不要自己生成 key。
    - 对每篇文献的描述只能来自我写的备注。背景里需要文献支撑、但清单里没有合适文献的断言，写 [待检索：需要什么样的文献]，不要编造来源。
    - 正文需要、但我没有提供的事实（例如数据规模或关键数字），写 [待补：需要的信息]，不要自行补充。
-   - 研究空白和本文贡献只能依据我写的内容。没有依据时，不要写本文“首次”“优于”或 state-of-the-art；结果的表述强度不超过我给出的结果。
+   - 研究空白和本文贡献只能依据我写的内容。没有依据时，不要写本文“首次”“优于”或 state-of-the-art；结果的表述强度不超过我给出的结果。清单和我的描述都撑不起某个空白时，写 [待补：研究空白的依据]，也不要写 no prior work、remains unexplored 这类我没给出依据的全称说法。
 
 2. 三步结构：
    - 第一步，建立领域：用一到两段说明研究主题的重要性和已有进展，从较宽的背景逐步收窄到本文要解决的具体问题。
@@ -1175,7 +1176,7 @@ Single candidate for this scenario (no alternative).
    - 学术英语，时态遵循【你的领域，如计算机科学、心理学】领域的惯例。
    - 正文中的特殊字符必须转义（例如：%、_、&），\cite{} 里的 key 保持原样。
    - 篇幅 500 到 900 词，除非我另有说明。材料不够时宁可写短，不要为了凑字数添加我没给的内容。
-   - 不展开与已有工作的逐组比较，那部分留给 Related Work（见 4.9）。
+   - 论文另有 Related Work 一节时，不展开与已有工作的逐组比较，那部分留给 Related Work（见 4.9）。没有这一节时（心理学、经济学等领域常见），第一步按主题回顾清单里的文献，篇幅相应放宽，第三步按领域惯例写研究目的或假设。
 
 4. 输出格式：
    - Part 1 [Outline]：三步提纲，每步列出要点和准备引用的 cite key。
@@ -1191,7 +1192,7 @@ Single candidate for this scenario (no alternative).
 [在此处粘贴文献清单，例如 smith2023graph 用图模型刻画 X，只在模拟数据上验证]
 ```
 
-💡 **Highlights**: Writes the Introduction in the three CARS moves (why the area matters, the gap, how this paper fills it), citing only the papers you list and keeping your cite keys. Background claims that need a source missing from your list become [待检索] placeholders, and it does not claim "first" or "better" without support from your input. Group-by-group comparison with prior work is left to 4.9. Parts 1 and 3 usually come back in Chinese; add "Reply in English" if you want them in English.
+💡 **Highlights**: Writes the Introduction in the three CARS moves (why the area matters, the gap, how this paper fills it), citing only the papers you list and keeping your cite keys. Background claims that need a source missing from your list become [待检索] placeholders, and it does not claim "first" or "better" without support from your input. If the paper has a separate Related Work section, group-by-group comparison is left to 4.9; otherwise the literature review goes into the Introduction. Parts 1 and 3 usually come back in Chinese; add "Reply in English" if you want them in English.
 
 Single candidate for this scenario (no alternative).
 
@@ -1714,7 +1715,7 @@ Use only the revisions I listed. If a change or location is missing, write [TODO
 4. 我没提供的事项一律留占位符，不要替我编写或默认声明：推荐审稿人写 [待补：推荐审稿人姓名、单位、邮箱]，回避审稿人写 [待补：回避审稿人及理由]，利益冲突写 [待补：利益冲突声明]，数据与代码可用性写 [待补：数据可用性声明]，伦理审批写 [待补：伦理审批机构与编号，不适用则删除]，AI 工具使用写 [待补：AI 使用声明，按期刊要求]。
 5. 不要编造编辑姓名、审稿人姓名、日期、基金号或机构信息。编辑姓名未知时用 "Dear Editor,"。
 6. 下方方括号小标题只说明每段写什么，成稿中不保留这些小标题。
-7. 如果我注明这是修改稿并给出稿件编号：开头一句改为 We are pleased to submit the revised version of our manuscript entitled "[论文标题]" (Manuscript ID: [稿件编号]) for further consideration in [期刊名称]. 研究亮点段改为用 2–3 句概括按审稿意见做的主要修改（只写我列出的修改），并说明随信附上逐条回复（Response to Reviewers）；适合理由段可以省略。
+7. 如果我注明这是修改稿：开头一句改为 We are pleased to submit the revised version of our manuscript entitled "[论文标题]" (Manuscript ID: [稿件编号]) for further consideration in [期刊名称]. 我没给稿件编号时写 [待补：稿件编号]。研究亮点段改为用 2–3 句概括按审稿意见做的主要修改（只写我列出的修改），并说明随信附上逐条回复（Response to Reviewers）；适合理由段可以省略。
 
 ## 输出格式
 [Date]
@@ -1756,7 +1757,7 @@ Sincerely,
 
 [可选：粘贴通讯作者信息，以及你已确定的推荐审稿人、利益冲突、数据可用性等内容]
 
-[可选：如果是修改稿，写明稿件编号和主要修改，或直接粘贴 6.2 输出的 Summary of Changes]
+[可选：如果是修改稿，写明“修改稿”、稿件编号和主要修改（主要修改可直接粘贴 6.2 输出的 Summary of Changes）]
 ```
 
 💡 **Highlights**: Keeps the upstream letter structure (research highlights, journal fit, declarations) and takes content only from your abstract and contributions. Suggested reviewers, conflicts of interest, data availability and anything else you did not supply are left as [待补] placeholders, and a list of them follows the letter. Nothing is invented. For a revision, it rewrites the opening and summarizes the changes you list.
