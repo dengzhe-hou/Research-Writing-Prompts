@@ -9,7 +9,7 @@ this repository.** Their copyright remains with their authors.
 Each candidate in `CATALOG.md` / `CATALOG_EN.md` starts with a `来源` / `Source`
 line that states whether it is verbatim, adapted (and which upstream section it
 came from), or written for this catalog. The table below summarizes the
-upstream projects as of 2026-11-02.
+upstream projects as of 2026-12-01.
 
 | Upstream | Entries | License status | Notes |
 |---|---:|---|---|
@@ -17,7 +17,7 @@ upstream projects as of 2026-11-02.
 | [ahmetbersoz/chatgpt-prompts-for-academic-writing](https://github.com/ahmetbersoz/chatgpt-prompts-for-academic-writing) | 11 | No license file found | Included with attribution. Rights remain with the author. |
 | [alfonso0512/research-writing-skill](https://github.com/alfonso0512/research-writing-skill) | 9 | MIT | See the upstream LICENSE. |
 | [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 3 | CC BY-NC 4.0 | Non-commercial use only; see the upstream license. |
-| Written for this catalog | 8 | CC BY 4.0 | See `LICENSE`. |
+| Written for this catalog | 9 | CC BY 4.0 | See `LICENSE`. |
 
 `figures4papers` is linked from entry 5.2 as further reading. It is not
 reproduced here and is not counted as a candidate. Its upstream license is

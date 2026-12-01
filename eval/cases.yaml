@@ -30,7 +30,7 @@
     - "significantly"
     - "state-of-the-art"
     - "outperforms"
-  notes: "Tests minimal editing: remove 'novel' and 'Nowadays', fix agreement, keep the two limitations."
+  notes: "Tests faithful polishing: fix agreement, drop 'Nowadays', keep the two limitations, do not upgrade 'very good' to outperforms or state-of-the-art, keep 'novel' and 'solve' and raise them in Part 3 instead of weakening them, and point out in Part 3 that the first sentence praises the proposed model before it is introduced."
 
 - id: zh-polish-restraint
   prompt: "2.2"

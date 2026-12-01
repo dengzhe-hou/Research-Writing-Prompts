@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this catalog, cite it using this metadata."
 title: "Research Writing Prompt Collection"
-abstract: "Plain-text prompts for 25 research-writing tasks, with sources, alternatives and a searchable web edition."
+abstract: "Plain-text prompts for common research-writing tasks, with sources, alternatives and a searchable web edition."
 type: software
 authors:
   - family-names: Hou
