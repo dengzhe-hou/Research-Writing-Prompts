@@ -5,6 +5,19 @@ versioned as a whole; individual prompts keep stable numeric IDs.
 
 ## Unreleased
 
+### Fixed
+
+- Web version: the 浏览目录 button and the skip link no longer expand every
+  prompt card. Only a link to a single card, such as `#p-1-1`, opens it.
+- Web version search now requires every space-separated word to match and
+  ignores spaces in the text, so 去AI味 finds 去 AI 味 and two-word queries
+  such as 英文 润色 work. Scenarios can also list search-only keywords
+  (`keywords` in `data/prompts.yaml`), such as 论文润色, 画图, rebuttal and
+  proofread.
+- `README_EN.md` labels the links to alternative candidates in English.
+- The site's description tags take their counts from the data instead of
+  fixed numbers.
+
 ### Added
 
 - Bilingual issue forms for submitting a new prompt and for suggesting an

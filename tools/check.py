@@ -58,6 +58,9 @@ def main() -> int:
             for key in ("title_zh", "title_en", "summary_zh", "summary_en"):
                 if not str(sc.get(key, "")).strip():
                     errors.append(f"{sid}: empty {key}")
+            keywords = sc.get("keywords", [])
+            if not isinstance(keywords, list) or not all(isinstance(k, str) and k.strip() for k in keywords):
+                errors.append(f"{sid}: keywords must be a list of non-empty strings")
             cands = sc.get("candidates", [])
             if not 1 <= len(cands) <= 2:
                 errors.append(f"{sid}: expected 1-2 candidates, got {len(cands)}")

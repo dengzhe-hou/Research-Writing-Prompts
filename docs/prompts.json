@@ -44,6 +44,10 @@
       "category": "translation",
       "category_zh": "翻译",
       "category_en": "Translation",
+      "keywords": [
+        "translate",
+        "中翻英"
+      ],
       "candidates": [
         {
           "tier": "primary",
@@ -82,6 +86,13 @@
       "category": "polishing",
       "category_zh": "润色",
       "category_en": "Polishing",
+      "keywords": [
+        "论文润色",
+        "英文论文润色",
+        "proofread",
+        "proofreading",
+        "language editing"
+      ],
       "candidates": [
         {
           "tier": "primary",
@@ -121,6 +132,10 @@
       "category": "polishing",
       "category_zh": "润色",
       "category_en": "Polishing",
+      "keywords": [
+        "论文润色",
+        "中文论文润色"
+      ],
       "candidates": [
         {
           "tier": "primary",
@@ -159,6 +174,9 @@
       "category": "polishing",
       "category_zh": "润色",
       "category_en": "Polishing",
+      "keywords": [
+        "humanize"
+      ],
       "candidates": [
         {
           "tier": "primary",
@@ -197,6 +215,7 @@
       "category": "polishing",
       "category_zh": "润色",
       "category_en": "Polishing",
+      "keywords": [],
       "candidates": [
         {
           "tier": "primary",
@@ -235,6 +254,10 @@
       "category": "restructuring",
       "category_zh": "缩写、扩写、逻辑检查",
       "category_en": "Shorten, expand, check logic",
+      "keywords": [
+        "精简",
+        "condense"
+      ],
       "candidates": [
         {
           "tier": "primary",
@@ -274,6 +297,7 @@
       "category": "restructuring",
       "category_zh": "缩写、扩写、逻辑检查",
       "category_en": "Shorten, expand, check logic",
+      "keywords": [],
       "candidates": [
         {
           "tier": "primary",
@@ -313,6 +337,7 @@
       "category": "restructuring",
       "category_zh": "缩写、扩写、逻辑检查",
       "category_en": "Shorten, expand, check logic",
+      "keywords": [],
       "candidates": [
         {
           "tier": "primary",
@@ -351,6 +376,7 @@
       "category": "paper-sections",
       "category_zh": "论文各部分",
       "category_en": "Paper sections",
+      "keywords": [],
       "candidates": [
         {
           "tier": "primary",
@@ -392,6 +418,7 @@
       "category": "paper-sections",
       "category_zh": "论文各部分",
       "category_en": "Paper sections",
+      "keywords": [],
       "candidates": [
         {
           "tier": "primary",
@@ -430,6 +457,7 @@
       "category": "paper-sections",
       "category_zh": "论文各部分",
       "category_en": "Paper sections",
+      "keywords": [],
       "candidates": [
         {
           "tier": "primary",
@@ -470,6 +498,7 @@
       "category": "paper-sections",
       "category_zh": "论文各部分",
       "category_en": "Paper sections",
+      "keywords": [],
       "candidates": [
         {
           "tier": "primary",
@@ -510,6 +539,7 @@
       "category": "paper-sections",
       "category_zh": "论文各部分",
       "category_en": "Paper sections",
+      "keywords": [],
       "candidates": [
         {
           "tier": "primary",
@@ -549,6 +579,7 @@
       "category": "paper-sections",
       "category_zh": "论文各部分",
       "category_en": "Paper sections",
+      "keywords": [],
       "candidates": [
         {
           "tier": "primary",
@@ -588,6 +619,7 @@
       "category": "paper-sections",
       "category_zh": "论文各部分",
       "category_en": "Paper sections",
+      "keywords": [],
       "candidates": [
         {
           "tier": "primary",
@@ -626,6 +658,10 @@
       "category": "paper-sections",
       "category_zh": "论文各部分",
       "category_en": "Paper sections",
+      "keywords": [
+        "题目",
+        "论文题目"
+      ],
       "candidates": [
         {
           "tier": "primary",
@@ -664,6 +700,7 @@
       "category": "paper-sections",
       "category_zh": "论文各部分",
       "category_en": "Paper sections",
+      "keywords": [],
       "candidates": [
         {
           "tier": "primary",
@@ -689,6 +726,7 @@
       "category": "experiments-figures",
       "category_zh": "实验与图表",
       "category_en": "Experiments and figures",
+      "keywords": [],
       "candidates": [
         {
           "tier": "primary",
@@ -727,6 +765,11 @@
       "category": "experiments-figures",
       "category_zh": "实验与图表",
       "category_en": "Experiments and figures",
+      "keywords": [
+        "画图",
+        "作图",
+        "可视化"
+      ],
       "candidates": [
         {
           "tier": "primary",
@@ -752,6 +795,9 @@
       "category": "experiments-figures",
       "category_zh": "实验与图表",
       "category_en": "Experiments and figures",
+      "keywords": [
+        "图注"
+      ],
       "candidates": [
         {
           "tier": "primary",
@@ -777,6 +823,9 @@
       "category": "experiments-figures",
       "category_zh": "实验与图表",
       "category_en": "Experiments and figures",
+      "keywords": [
+        "表注"
+      ],
       "candidates": [
         {
           "tier": "primary",
@@ -802,6 +851,7 @@
       "category": "experiments-figures",
       "category_zh": "实验与图表",
       "category_en": "Experiments and figures",
+      "keywords": [],
       "candidates": [
         {
           "tier": "primary",
@@ -840,6 +890,10 @@
       "category": "review-submission",
       "category_zh": "审稿与投稿",
       "category_en": "Review and submission",
+      "keywords": [
+        "模拟审稿",
+        "peer review"
+      ],
       "candidates": [
         {
           "tier": "primary",
@@ -878,6 +932,13 @@
       "category": "review-submission",
       "category_zh": "审稿与投稿",
       "category_en": "Review and submission",
+      "keywords": [
+        "修改说明",
+        "rebuttal",
+        "大修",
+        "小修",
+        "response letter"
+      ],
       "candidates": [
         {
           "tier": "primary",
@@ -916,6 +977,7 @@
       "category": "review-submission",
       "category_zh": "审稿与投稿",
       "category_en": "Review and submission",
+      "keywords": [],
       "candidates": [
         {
           "tier": "primary",
