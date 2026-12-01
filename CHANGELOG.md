@@ -5,6 +5,8 @@ versioned as a whole; individual prompts keep stable numeric IDs.
 
 ## Unreleased
 
+## v1.1.0 — 2026-12-01
+
 ### Fixed
 
 - 1.1 and 2.1 escape only unescaped characters in the text and leave keys
@@ -29,6 +31,8 @@ versioned as a whole; individual prompts keep stable numeric IDs.
 
 ### Added
 
+- A one-line Star reminder after the prompts in both READMEs and once
+  after the first copy on the web version.
 - 4.10 Introduction, written for this catalog. It follows Swales's CARS
   moves, cites only the papers you list, and leaves [待检索] where a
   background claim needs a source you did not give. It works whether or

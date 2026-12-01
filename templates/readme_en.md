@@ -61,6 +61,8 @@ Most prompts are written in Chinese, for researchers who draft in Chinese and pu
 <!-- prompts:start -->
 
 {{prompts}}
+
+> If this is useful, a [Star](https://github.com/dengzhe-hou/Research-Writing-Prompts) makes it easy to find again.
 <!-- prompts:end -->
 
 ## 5. Examples and evaluation

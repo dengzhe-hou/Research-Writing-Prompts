@@ -1232,6 +1232,8 @@ Sincerely,
 
 </details>
 
+
+> 觉得有用的话，点个 [Star](https://github.com/dengzhe-hou/Research-Writing-Prompts) 方便下次找到。
 <!-- prompts:end -->
 
 ## 5. 示例与评测

@@ -1234,6 +1234,8 @@ Sincerely,
 
 </details>
 
+
+> If this is useful, a [Star](https://github.com/dengzhe-hou/Research-Writing-Prompts) makes it easy to find again.
 <!-- prompts:end -->
 
 ## 5. Examples and evaluation

@@ -607,8 +607,22 @@ function searchTerms(q) {
 function matchesTerms(text, flat, terms) {
   return terms.every((t) => text.includes(t) || flat.includes(t));
 }
+let starHinted = false;
+function starHint() {
+  if (starHinted) return;
+  starHinted = true;
+  const a = document.createElement("a");
+  a.href = "https://github.com/dengzhe-hou/Research-Writing-Prompts";
+  a.target = "_blank";
+  a.rel = "noopener";
+  a.textContent = "已复制。觉得有用的话，点个 Star 方便下次找到 ↗";
+  a.style.cssText = "position:fixed;right:16px;bottom:16px;z-index:50;max-width:calc(100vw - 32px);padding:10px 14px;border-radius:8px;background:#1f1f1f;color:#fff;font-size:14px;line-height:1.4;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.18)";
+  document.body.appendChild(a);
+  setTimeout(() => a.remove(), 6000);
+}
 function copyText(text, btn) {
   const done = () => {
+    starHint();
     btn.textContent = "已复制 / Copied";
     btn.classList.add("done");
     setTimeout(() => { btn.textContent = "复制 / Copy"; btn.classList.remove("done"); }, 1600);
