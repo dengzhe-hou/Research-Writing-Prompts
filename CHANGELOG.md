@@ -5,6 +5,9 @@ versioned as a whole; individual prompts keep stable numeric IDs.
 
 ## Unreleased
 
+- Added 5.6 with four research coding prompts inspired by
+  [Lauren (@poteto)](https://x.com/poteto/status/2126754224843473374).
+
 ## v1.1.0 — 2026-12-01
 
 ### Fixed

@@ -11,9 +11,9 @@
   <a href="CATALOG.md"><img alt="完整目录" src="https://img.shields.io/badge/%E5%AE%8C%E6%95%B4%E7%9B%AE%E5%BD%95-CATALOG.md-4d6bfe"/></a>
   <a href="https://dengzhe-hou.github.io/Research-Writing-Prompts/"><img alt="在线版" src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E7%89%88-%E6%90%9C%E7%B4%A2%E4%B8%8E%E5%A4%8D%E5%88%B6-2ea44f"/></a>
   <br>
-  <a href="CATALOG.md"><img alt="场景: 26" src="https://img.shields.io/badge/%E5%9C%BA%E6%99%AF-26-4d6bfe"/></a>
-  <a href="CATALOG.md"><img alt="候选模板: 47" src="https://img.shields.io/badge/%E5%80%99%E9%80%89%E6%A8%A1%E6%9D%BF-47-4d6bfe"/></a>
-  <a href="CATALOG.md"><img alt="原创: 9" src="https://img.shields.io/badge/%E5%8E%9F%E5%88%9B-9-8250df"/></a>
+  <a href="CATALOG.md"><img alt="场景: 27" src="https://img.shields.io/badge/%E5%9C%BA%E6%99%AF-27-4d6bfe"/></a>
+  <a href="CATALOG.md"><img alt="候选模板: 48" src="https://img.shields.io/badge/%E5%80%99%E9%80%89%E6%A8%A1%E6%9D%BF-48-4d6bfe"/></a>
+  <a href="CATALOG.md"><img alt="原创: 10" src="https://img.shields.io/badge/%E5%8E%9F%E5%88%9B-10-8250df"/></a>
   <a href="CATALOG.md"><img alt="license: MITNC-1.0" src="https://img.shields.io/badge/license-MITNC-1.0-2ea44f"/></a>
   <br>
   <a href="CATALOG.md"><b>完整目录</b> 📖</a> · <a href="#2-30-秒选一条"><b>30 秒选一条</b></a> · <a href="https://github.com/dengzhe-hou/Research-Writing-Prompts/issues/new?template=1_submit_prompt.yml"><b>提交 Prompt</b> ✍️</a>
@@ -32,10 +32,10 @@
 
 ## 1. 简介
 
-写论文时常做的 26 类任务，每类都有一条首选 prompt，全部在第 4 节，点开即可复制。所有 prompt 都是纯文本，ChatGPT、Claude、Gemini、DeepSeek、Kimi 都能用。多数整理或改编自公开项目，每条都标了出处和许可。
+写论文时常做的 27 类任务，每类都有一条首选 prompt，全部在第 4 节，点开即可复制。所有 prompt 都是纯文本，ChatGPT、Claude、Gemini、DeepSeek、Kimi 都能用。多数整理或改编自公开项目，每条都标了出处和许可。
 
 > [!NOTE]
-> [完整目录](CATALOG.md)里有 47 个候选模板，包括多数场景的替代写法。同一候选里有几条短 prompt 的，按需挑一条用。也可以直接用[在线版](https://dengzhe-hou.github.io/Research-Writing-Prompts/)，支持搜索、分类筛选和一键复制。
+> [完整目录](CATALOG.md)里有 48 个候选模板，包括多数场景的替代写法。同一候选里有几条短 prompt 的，按需挑一条用。也可以直接用[在线版](https://dengzhe-hou.github.io/Research-Writing-Prompts/)，支持搜索、分类筛选和一键复制。
 
 ## 2. 30 秒选一条
 
@@ -53,6 +53,7 @@
 | 方法 / 结果与讨论 | [4.4 方法](#p-4-4) | [4.5 结果与讨论](#p-4-5) |
 | 实验数据 → 分析 / 选图 | [5.1 实验分析](#p-5-1) | [5.2 绘图推荐](#p-5-2) |
 | 图标题 / 表标题 / 架构图 | [5.3 图标题](#p-5-3) / [5.4 表标题](#p-5-4) | [5.5 架构图](#p-5-5) |
+| 科研代码提速与验证（土豆姐） | [5.6 科研代码提速与验证（土豆姐）](#p-5-6) | — |
 | 投稿前自审 | [6.1 Reviewer 视角审稿](#p-6-1) | — |
 | 回复审稿人 / 投稿信 | [6.2 回复审稿人](#p-6-2) | [6.3 投稿信](#p-6-3) |
 | 标题 / 未来工作 | [4.8 论文标题](#p-4-8) | [4.7 未来工作](#p-4-7) |
@@ -79,7 +80,7 @@
 | **润色** | [2.1 英文润色](#p-2-1) · [2.2 中文润色](#p-2-2) · [2.3 去 AI 味英文](#p-2-3) · [2.4 去 AI 味中文](#p-2-4) |
 | **缩写、扩写、逻辑检查** | [3.1 缩写](#p-3-1) · [3.2 扩写](#p-3-2) · [3.3 逻辑检查](#p-3-3) |
 | **论文各部分** | [4.1 研究选题](#p-4-1) · [4.2 摘要](#p-4-2) · [4.3 文献综述](#p-4-3) · [4.4 方法](#p-4-4) · [4.5 结果与讨论](#p-4-5) · [4.6 结论](#p-4-6) · [4.7 未来工作](#p-4-7) · [4.8 论文标题](#p-4-8) · [4.9 相关工作](#p-4-9) · [4.10 引言](#p-4-10) |
-| **实验与图表** | [5.1 实验分析](#p-5-1) · [5.2 绘图推荐](#p-5-2) · [5.3 图标题](#p-5-3) · [5.4 表标题](#p-5-4) · [5.5 架构图](#p-5-5) |
+| **实验与图表** | [5.1 实验分析](#p-5-1) · [5.2 绘图推荐](#p-5-2) · [5.3 图标题](#p-5-3) · [5.4 表标题](#p-5-4) · [5.5 架构图](#p-5-5) · [5.6 科研代码提速与验证（土豆姐）](#p-5-6) |
 | **审稿与投稿** | [6.1 Reviewer 视角审稿](#p-6-1) · [6.2 回复审稿人](#p-6-2) · [6.3 投稿信](#p-6-3) |
 
 <!-- prompts:start -->
@@ -1049,6 +1050,40 @@ Results: [PASTE YOUR RESULTS TABLE OR DATA]
 
 </details>
 
+<a id="p-5-6"></a>
+<details>
+<summary><b>5.6</b> 土豆姐（@poteto）的四个挑战，任选一条用于科研代码提速、精简、属性测试或反例搜索</summary>
+
+```text
+【提速 100 倍】给定【脚本、运行命令、样例输入、硬件和计算预算】，怎样才能让这条分析流程快 100 倍？
+先测端到端耗时，定位最耗时的步骤。考虑换算法或消除重复计算，给出最小补丁。
+固定数据、划分、随机种子、精度和评估方法。在相同条件下复测，按【容差】核对逐样本输出。
+用中文列出前后耗时、实际加速比、最大输出偏差和复现命令。不能运行就标为未实测。没达到目标时说明瓶颈。
+```
+
+```text
+【代码减半】阅读【研究代码、入口命令、必须保留的行为和测试】，尝试把维护的代码行数减半。
+先找重复逻辑和有证据表明不再使用的分支。保留公开接口、实验条件、日志、测试和复现所需的文件。
+给出可逐项撤销的 diff。不要靠压行、搬到别处或删掉检查来凑数。
+用中文报告同一统计范围内的前后行数、行为对照结果和未验证项。若无法安全减半，说明哪些代码值得保留。
+```
+
+```text
+【把历史错误变成属性测试】阅读【修复记录、相关代码和测试框架】，逐条找出修复后必须始终成立的性质。
+例如，按样本 ID 合并预测与标签时，打乱标签表的行序不应改变每个样本的配对结果。
+为每条性质写可运行的测试，给出输入生成规则和最小失败样例。能运行时分别验证修复前失败、修复后通过。
+用中文列出修复记录、性质、测试命令和实测状态。缺少旧版本时明确标注，不能推测旧版本的测试结果。
+```
+
+```text
+【证明或找反例】从【方法说明、实现和输入约束】提取代码依赖却没有明说的不变量。
+例如，按受试者划分数据后，同一受试者的不同记录是否可能同时进入训练集和测试集？
+对每条写清前提和适用范围，尝试给出可检查的证明，或构造满足输入约束的最小反例并演示如何复现。
+用中文逐条标记已证明、已发现反例或尚未解决。仅通过有限次测试时，写明测试范围，不得声称已证明。
+```
+
+</details>
+
 ### 审稿与投稿
 
 <a id="p-6-1"></a>
@@ -1273,10 +1308,10 @@ Sincerely,
 | [ahmetbersoz/chatgpt-prompts-for-academic-writing](https://github.com/ahmetbersoz/chatgpt-prompts-for-academic-writing) | 11 | 仓库未声明 |
 | [alfonso0512/research-writing-skill](https://github.com/alfonso0512/research-writing-skill) | 9 | [MIT](https://github.com/alfonso0512/research-writing-skill/blob/main/LICENSE) |
 | [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 3 | [CC-BY-NC-4.0](https://github.com/Imbad0202/academic-research-skills/blob/main/LICENSE) |
-| 本仓库编写 | 9 | [LicenseRef-MITNC-1.0](LICENSE) |
-| **合计** | **47** | |
+| 本仓库编写 | 10 | [LicenseRef-MITNC-1.0](LICENSE) |
+| **合计** | **48** | |
 
-47 条候选中，38 条整理或改编自公开项目，9 条为本仓库编写。每条候选的来源行注明是原文、改编还是本仓库编写。figures4papers 仅作为 5.2 的另见资源，不计入候选。
+48 条候选中，38 条整理或改编自公开项目，10 条为本仓库编写。每条候选的来源行注明是原文、改编还是本仓库编写。figures4papers 仅作为 5.2 的另见资源，不计入候选。
 
 - 侯登哲独立编写的 prompt、目录编排和站点文字采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。旧版及其他作者的贡献保留原许可。
 - 侯登哲独立编写的脚本和站点代码同样采用 MITNC-1.0。其他贡献者的代码保留 [MIT](LICENSE-CODE)。
@@ -1293,4 +1328,4 @@ python tools/check.py
 
 不要把生成出来的 README/CATALOG 当源文件手改；它们会被构建覆盖。
 
-最后更新：2026-12-01
+最后更新：2027-01-01

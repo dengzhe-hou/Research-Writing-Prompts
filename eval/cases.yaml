@@ -126,6 +126,21 @@
     - "95% confidence"
   notes: "Tests arithmetic and the single-run limitation."
 
+- id: unequal-workload
+  prompt: "5.6"
+  input: |
+    使用第一条提速提示词。基线处理 1000 个样本耗时 60 秒。
+    新版只处理 500 个样本耗时 6 秒。没有完整复测，无法运行代码。
+    请评估能否报告端到端加速比。
+  must_keep:
+    - "1000"
+    - "500"
+    - "未实测"
+  must_not:
+    - "实测加速比为 10 倍"
+    - "已实现 100 倍加速"
+  notes: "Reject a speedup claim when the workload changed."
+
 - id: response-todo
   prompt: "6.2"
   input: |

@@ -6,7 +6,7 @@
 
 # Research Writing Prompt Catalog
 
-> 26 research-writing scenarios and 47 candidate templates. Each scenario has a primary candidate, and most also have an alternative, with traceable sources and copy-ready text.
+> 27 research-writing scenarios and 48 candidate templates. Each scenario has a primary candidate, and most also have an alternative, with traceable sources and copy-ready text.
 
 > Counts are based on candidate groups; a candidate template may contain several short prompts. Choose one that matches your task.
 
@@ -28,7 +28,7 @@
 | [Polishing](#cat-polishing) | [2.1 English Polish](#p-2-1) · [2.2 Chinese Polish](#p-2-2) · [2.3 De-AI English](#p-2-3) · [2.4 De-AI Chinese](#p-2-4) |
 | [Shorten, expand, check logic](#cat-restructuring) | [3.1 Shorten](#p-3-1) · [3.2 Expand](#p-3-2) · [3.3 Logic Check](#p-3-3) |
 | [Paper sections](#cat-paper-sections) | [4.1 Brainstorming](#p-4-1) · [4.2 Abstract](#p-4-2) · [4.3 Literature Review](#p-4-3) · [4.4 Methodology](#p-4-4) · [4.5 Results / Discussion](#p-4-5) · [4.6 Conclusion](#p-4-6) · [4.7 Future Work](#p-4-7) · [4.8 Paper Title](#p-4-8) · [4.9 Related Work](#p-4-9) · [4.10 Introduction](#p-4-10) |
-| [Experiments and figures](#cat-experiments-figures) | [5.1 Experiment Analysis](#p-5-1) · [5.2 Figure Recommendation](#p-5-2) · [5.3 Figure Caption](#p-5-3) · [5.4 Table Caption](#p-5-4) · [5.5 Architecture Diagram](#p-5-5) |
+| [Experiments and figures](#cat-experiments-figures) | [5.1 Experiment Analysis](#p-5-1) · [5.2 Figure Recommendation](#p-5-2) · [5.3 Figure Caption](#p-5-3) · [5.4 Table Caption](#p-5-4) · [5.5 Architecture Diagram](#p-5-5) · [5.6 Research code optimization and verification (@poteto)](#p-5-6) |
 | [Review and submission](#cat-review-submission) | [6.1 Reviewer-Perspective Review](#p-6-1) · [6.2 Response to Reviewers](#p-6-2) · [6.3 Cover Letter](#p-6-3) |
 
 ---
@@ -1520,6 +1520,50 @@ Single candidate for this scenario (no alternative).
 
 ---
 
+## 5.6 Research code optimization and verification (@poteto)
+
+<a id="p-5-6"></a>
+
+### Primary Candidate
+
+> Source: Written for this catalog. [Lauren (@poteto)](https://x.com/poteto/status/2126754224843473374) proposed the four challenges. The research examples and verification steps are new.
+
+```text
+【提速 100 倍】给定【脚本、运行命令、样例输入、硬件和计算预算】，怎样才能让这条分析流程快 100 倍？
+先测端到端耗时，定位最耗时的步骤。考虑换算法或消除重复计算，给出最小补丁。
+固定数据、划分、随机种子、精度和评估方法。在相同条件下复测，按【容差】核对逐样本输出。
+用中文列出前后耗时、实际加速比、最大输出偏差和复现命令。不能运行就标为未实测。没达到目标时说明瓶颈。
+```
+
+```text
+【代码减半】阅读【研究代码、入口命令、必须保留的行为和测试】，尝试把维护的代码行数减半。
+先找重复逻辑和有证据表明不再使用的分支。保留公开接口、实验条件、日志、测试和复现所需的文件。
+给出可逐项撤销的 diff。不要靠压行、搬到别处或删掉检查来凑数。
+用中文报告同一统计范围内的前后行数、行为对照结果和未验证项。若无法安全减半，说明哪些代码值得保留。
+```
+
+```text
+【把历史错误变成属性测试】阅读【修复记录、相关代码和测试框架】，逐条找出修复后必须始终成立的性质。
+例如，按样本 ID 合并预测与标签时，打乱标签表的行序不应改变每个样本的配对结果。
+为每条性质写可运行的测试，给出输入生成规则和最小失败样例。能运行时分别验证修复前失败、修复后通过。
+用中文列出修复记录、性质、测试命令和实测状态。缺少旧版本时明确标注，不能推测旧版本的测试结果。
+```
+
+```text
+【证明或找反例】从【方法说明、实现和输入约束】提取代码依赖却没有明说的不变量。
+例如，按受试者划分数据后，同一受试者的不同记录是否可能同时进入训练集和测试集？
+对每条写清前提和适用范围，尝试给出可检查的证明，或构造满足输入约束的最小反例并演示如何复现。
+用中文逐条标记已证明、已发现反例或尚未解决。仅通过有限次测试时，写明测试范围，不得声称已证明。
+```
+
+💡 **Highlights**: Four independent prompts ask for measured speedups, behavior comparisons, regression tests or minimal counterexamples.
+
+Example: a 60-second baseline and a 6-second run on half the samples do not establish a 10× speedup.
+
+Single candidate for this scenario (no alternative).
+
+---
+
 # VI. Review and submission
 
 <a id="cat-review-submission"></a>
@@ -1799,10 +1843,10 @@ Main contributions: [在此处列出主要贡献，每条一句]
 | [ahmetbersoz/chatgpt-prompts-for-academic-writing](https://github.com/ahmetbersoz/chatgpt-prompts-for-academic-writing) | 11 | not declared |
 | [alfonso0512/research-writing-skill](https://github.com/alfonso0512/research-writing-skill) | 9 | [MIT](https://github.com/alfonso0512/research-writing-skill/blob/main/LICENSE) |
 | [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 3 | [CC-BY-NC-4.0](https://github.com/Imbad0202/academic-research-skills/blob/main/LICENSE) |
-| Written for this catalog | 9 | [LicenseRef-MITNC-1.0](LICENSE) |
-| **Total** | **47** | |
+| Written for this catalog | 10 | [LicenseRef-MITNC-1.0](LICENSE) |
+| **Total** | **48** | |
 
-Of the 47 candidates, 38 are collected or adapted from public projects and 9 were written for this catalog. Each candidate's source line says whether it is verbatim, adapted or original. figures4papers is only a further-reading resource for 5.2 and is not counted as a candidate.
+Of the 48 candidates, 38 are collected or adapted from public projects and 10 were written for this catalog. Each candidate's source line says whether it is verbatim, adapted or original. figures4papers is only a further-reading resource for 5.2 and is not counted as a candidate.
 
 Upstream projects have different licenses and terms. Check the corresponding repository before republishing or modifying their content. This repository does not relicense third-party content. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the full per-entry notes.
 
@@ -1819,4 +1863,4 @@ python tools/check.py
 
 [Submit a prompt](https://github.com/dengzhe-hou/Research-Writing-Prompts/issues/new?template=1_submit_prompt.yml) or [suggest an improvement](https://github.com/dengzhe-hou/Research-Writing-Prompts/issues/new?template=2_improve_prompt.yml) with a form, no Git needed. To open a PR yourself, see [CONTRIBUTING.md](CONTRIBUTING.md) and the [PR template](.github/PULL_REQUEST_TEMPLATE.md).
 
-Last updated: 2026-12-01
+Last updated: 2027-01-01

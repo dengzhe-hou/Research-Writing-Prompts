@@ -11,9 +11,9 @@
   <a href="CATALOG_EN.md"><img alt="Full catalog" src="https://img.shields.io/badge/CATALOG-English-4d6bfe"/></a>
   <a href="https://dengzhe-hou.github.io/Research-Writing-Prompts/"><img alt="Web version" src="https://img.shields.io/badge/Web%20version-search%20%26%20copy-2ea44f"/></a>
   <br>
-  <a href="CATALOG_EN.md"><img alt="scenarios: 26" src="https://img.shields.io/badge/scenarios-26-4d6bfe"/></a>
-  <a href="CATALOG_EN.md"><img alt="candidates: 47" src="https://img.shields.io/badge/candidates-47-4d6bfe"/></a>
-  <a href="CATALOG_EN.md"><img alt="original: 9" src="https://img.shields.io/badge/original-9-8250df"/></a>
+  <a href="CATALOG_EN.md"><img alt="scenarios: 27" src="https://img.shields.io/badge/scenarios-27-4d6bfe"/></a>
+  <a href="CATALOG_EN.md"><img alt="candidates: 48" src="https://img.shields.io/badge/candidates-48-4d6bfe"/></a>
+  <a href="CATALOG_EN.md"><img alt="original: 10" src="https://img.shields.io/badge/original-10-8250df"/></a>
   <a href="CATALOG_EN.md"><img alt="license: MITNC-1.0" src="https://img.shields.io/badge/license-MITNC-1.0-2ea44f"/></a>
   <br>
   <a href="CATALOG_EN.md"><b>Full catalog</b> 📖</a> · <a href="#2-pick-one-in-30-seconds"><b>Pick one in 30 seconds</b></a> · <a href="https://github.com/dengzhe-hou/Research-Writing-Prompts/issues/new?template=1_submit_prompt.yml"><b>Submit a prompt</b> ✍️</a>
@@ -32,12 +32,12 @@
 
 ## 1. What this is
 
-Plain-text prompts for the 26 writing tasks that come up most often in research papers, one recommended prompt per task, all in [section 4](#4-prompts). Copy one into ChatGPT, Claude, Gemini, DeepSeek, Kimi or any other chat model. Most are collected or adapted from public projects; every entry names its source and license.
+Plain-text prompts for the 27 writing tasks that come up most often in research papers, one recommended prompt per task, all in [section 4](#4-prompts). Copy one into ChatGPT, Claude, Gemini, DeepSeek, Kimi or any other chat model. Most are collected or adapted from public projects; every entry names its source and license.
 
 Most prompts are written in Chinese, for researchers who draft in Chinese and publish in English. They produce English paper text, and many also return a Chinese translation or change log. To get everything in English, add `Reply in English` at the end of your input.
 
 > [!NOTE]
-> The [full catalog](CATALOG_EN.md) has 47 candidate templates, including alternatives for most scenarios. Some candidates contain several short prompts; pick the one that fits. There is also a [web version](https://dengzhe-hou.github.io/Research-Writing-Prompts/) with search, category filters and one-click copy.
+> The [full catalog](CATALOG_EN.md) has 48 candidate templates, including alternatives for most scenarios. Some candidates contain several short prompts; pick the one that fits. There is also a [web version](https://dengzhe-hou.github.io/Research-Writing-Prompts/) with search, category filters and one-click copy.
 
 ## 2. Pick one in 30 seconds
 
@@ -55,6 +55,7 @@ Most prompts are written in Chinese, for researchers who draft in Chinese and pu
 | Method / results and discussion | [4.4 Methodology](#p-4-4) | [4.5 Results / Discussion](#p-4-5) |
 | Results table → analysis / figure | [5.1 Experiment Analysis](#p-5-1) | [5.2 Figure Recommendation](#p-5-2) |
 | Figure / table caption / diagram | [5.3 Figure Caption](#p-5-3) / [5.4 Table Caption](#p-5-4) | [5.5 Architecture Diagram](#p-5-5) |
+| Speed up and verify research code (@poteto) | [5.6 Research code optimization and verification (@poteto)](#p-5-6) | — |
 | Self-review before submission | [6.1 Reviewer-Perspective Review](#p-6-1) | — |
 | Response / cover letter | [6.2 Response to Reviewers](#p-6-2) | [6.3 Cover Letter](#p-6-3) |
 | Title / future work | [4.8 Paper Title](#p-4-8) | [4.7 Future Work](#p-4-7) |
@@ -81,7 +82,7 @@ Most prompts are written in Chinese, for researchers who draft in Chinese and pu
 | **Polishing** | [2.1 English Polish](#p-2-1) · [2.2 Chinese Polish](#p-2-2) · [2.3 De-AI English](#p-2-3) · [2.4 De-AI Chinese](#p-2-4) |
 | **Shorten, expand, check logic** | [3.1 Shorten](#p-3-1) · [3.2 Expand](#p-3-2) · [3.3 Logic Check](#p-3-3) |
 | **Paper sections** | [4.1 Brainstorming](#p-4-1) · [4.2 Abstract](#p-4-2) · [4.3 Literature Review](#p-4-3) · [4.4 Methodology](#p-4-4) · [4.5 Results / Discussion](#p-4-5) · [4.6 Conclusion](#p-4-6) · [4.7 Future Work](#p-4-7) · [4.8 Paper Title](#p-4-8) · [4.9 Related Work](#p-4-9) · [4.10 Introduction](#p-4-10) |
-| **Experiments and figures** | [5.1 Experiment Analysis](#p-5-1) · [5.2 Figure Recommendation](#p-5-2) · [5.3 Figure Caption](#p-5-3) · [5.4 Table Caption](#p-5-4) · [5.5 Architecture Diagram](#p-5-5) |
+| **Experiments and figures** | [5.1 Experiment Analysis](#p-5-1) · [5.2 Figure Recommendation](#p-5-2) · [5.3 Figure Caption](#p-5-3) · [5.4 Table Caption](#p-5-4) · [5.5 Architecture Diagram](#p-5-5) · [5.6 Research code optimization and verification (@poteto)](#p-5-6) |
 | **Review and submission** | [6.1 Reviewer-Perspective Review](#p-6-1) · [6.2 Response to Reviewers](#p-6-2) · [6.3 Cover Letter](#p-6-3) |
 
 <!-- prompts:start -->
@@ -1051,6 +1052,40 @@ Results: [PASTE YOUR RESULTS TABLE OR DATA]
 
 </details>
 
+<a id="p-5-6"></a>
+<details>
+<summary><b>5.6</b> Four challenges inspired by @poteto for research code: speed, simplification, property tests and counterexamples</summary>
+
+```text
+【提速 100 倍】给定【脚本、运行命令、样例输入、硬件和计算预算】，怎样才能让这条分析流程快 100 倍？
+先测端到端耗时，定位最耗时的步骤。考虑换算法或消除重复计算，给出最小补丁。
+固定数据、划分、随机种子、精度和评估方法。在相同条件下复测，按【容差】核对逐样本输出。
+用中文列出前后耗时、实际加速比、最大输出偏差和复现命令。不能运行就标为未实测。没达到目标时说明瓶颈。
+```
+
+```text
+【代码减半】阅读【研究代码、入口命令、必须保留的行为和测试】，尝试把维护的代码行数减半。
+先找重复逻辑和有证据表明不再使用的分支。保留公开接口、实验条件、日志、测试和复现所需的文件。
+给出可逐项撤销的 diff。不要靠压行、搬到别处或删掉检查来凑数。
+用中文报告同一统计范围内的前后行数、行为对照结果和未验证项。若无法安全减半，说明哪些代码值得保留。
+```
+
+```text
+【把历史错误变成属性测试】阅读【修复记录、相关代码和测试框架】，逐条找出修复后必须始终成立的性质。
+例如，按样本 ID 合并预测与标签时，打乱标签表的行序不应改变每个样本的配对结果。
+为每条性质写可运行的测试，给出输入生成规则和最小失败样例。能运行时分别验证修复前失败、修复后通过。
+用中文列出修复记录、性质、测试命令和实测状态。缺少旧版本时明确标注，不能推测旧版本的测试结果。
+```
+
+```text
+【证明或找反例】从【方法说明、实现和输入约束】提取代码依赖却没有明说的不变量。
+例如，按受试者划分数据后，同一受试者的不同记录是否可能同时进入训练集和测试集？
+对每条写清前提和适用范围，尝试给出可检查的证明，或构造满足输入约束的最小反例并演示如何复现。
+用中文逐条标记已证明、已发现反例或尚未解决。仅通过有限次测试时，写明测试范围，不得声称已证明。
+```
+
+</details>
+
 ### Review and submission
 
 <a id="p-6-1"></a>
@@ -1275,10 +1310,10 @@ For multi-step work such as literature reviews, drafting a whole paper or rebutt
 | [ahmetbersoz/chatgpt-prompts-for-academic-writing](https://github.com/ahmetbersoz/chatgpt-prompts-for-academic-writing) | 11 | not declared |
 | [alfonso0512/research-writing-skill](https://github.com/alfonso0512/research-writing-skill) | 9 | [MIT](https://github.com/alfonso0512/research-writing-skill/blob/main/LICENSE) |
 | [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 3 | [CC-BY-NC-4.0](https://github.com/Imbad0202/academic-research-skills/blob/main/LICENSE) |
-| Written for this catalog | 9 | [LicenseRef-MITNC-1.0](LICENSE) |
-| **Total** | **47** | |
+| Written for this catalog | 10 | [LicenseRef-MITNC-1.0](LICENSE) |
+| **Total** | **48** | |
 
-Of the 47 candidates, 38 are collected or adapted from public projects and 9 were written for this catalog. Each candidate's source line says whether it is verbatim, adapted or original. figures4papers is only a further-reading resource for 5.2 and is not counted as a candidate.
+Of the 48 candidates, 38 are collected or adapted from public projects and 10 were written for this catalog. Each candidate's source line says whether it is verbatim, adapted or original. figures4papers is only a further-reading resource for 5.2 and is not counted as a candidate.
 
 - The [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) covers original prompts, catalog arrangement and site text authored solely by Dengzhe Hou. Prior versions and other contributions retain their original terms.
 - Scripts and site code authored solely by Dengzhe Hou also use MITNC-1.0. Other contributors’ code retains its [MIT license](LICENSE-CODE).
@@ -1295,4 +1330,4 @@ python tools/check.py
 
 Do not hand-edit the generated README/CATALOG files; the build overwrites them.
 
-Last updated: 2026-12-01
+Last updated: 2027-01-01
