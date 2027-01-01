@@ -55,7 +55,7 @@ UPSTREAMS = [
         "id": "original",
         "name": "written for this catalog",
         "url": "",
-        "license": "CC-BY-4.0",
+        "license": "LicenseRef-MITNC-1.0",
         "license_url": "LICENSE",
     },
 ]

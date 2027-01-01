@@ -1,9 +1,6 @@
 # Third-party notices
 
-This repository collects and adapts prompts from several public projects. The
-catalog text, the arrangement and the prompts written for this repository are
-licensed under CC BY 4.0 (see `LICENSE`). Scripts under `tools/` and `eval/` and the site code are licensed
-under MIT (see `LICENSE-CODE`). **Third-party prompts are not relicensed by
+This repository collects and adapts prompts from several public projects. The current original prompts, catalog text, arrangement and code authored solely by Dengzhe Hou use MITNC-1.0 (see `LICENSE`). Earlier grants and other contributions remain under their original terms (see `LICENSE-CC-BY-4.0` and `LICENSE-CODE`). **Third-party prompts are not relicensed by
 this repository.** Their copyright remains with their authors.
 
 Each candidate in `CATALOG.md` / `CATALOG_EN.md` starts with a `来源` / `Source`
@@ -17,7 +14,7 @@ upstream projects as of 2026-12-01.
 | [ahmetbersoz/chatgpt-prompts-for-academic-writing](https://github.com/ahmetbersoz/chatgpt-prompts-for-academic-writing) | 11 | No license file found | Included with attribution. Rights remain with the author. |
 | [alfonso0512/research-writing-skill](https://github.com/alfonso0512/research-writing-skill) | 9 | MIT | See the upstream LICENSE. |
 | [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 3 | CC BY-NC 4.0 | Non-commercial use only; see the upstream license. |
-| Written for this catalog | 9 | CC BY 4.0 | See `LICENSE`. |
+| Written for this catalog | 9 | MITNC-1.0 | See `LICENSE`. |
 
 `figures4papers` is linked from entry 5.2 as further reading. It is not
 reproduced here and is not counted as a candidate. Its upstream license is
