@@ -6,7 +6,7 @@
 
 # Research Writing Prompt Catalog
 
-> 26 个科研写作场景，共 47 个候选模板。每个场景有一条首选候选，多数另有一条替代候选，来源可追溯，复制即用。
+> 27 个科研写作场景，共 48 个候选模板。每个场景有一条首选候选，多数另有一条替代候选，来源可追溯，复制即用。
 
 > 按候选分组计数；一个候选模板内可能有多条短 prompt，按任务任选一条使用。
 
@@ -28,7 +28,7 @@
 | [润色](#cat-polishing) | [2.1 英文润色](#p-2-1) · [2.2 中文润色](#p-2-2) · [2.3 去 AI 味英文](#p-2-3) · [2.4 去 AI 味中文](#p-2-4) |
 | [缩写、扩写、逻辑检查](#cat-restructuring) | [3.1 缩写](#p-3-1) · [3.2 扩写](#p-3-2) · [3.3 逻辑检查](#p-3-3) |
 | [论文各部分](#cat-paper-sections) | [4.1 研究选题](#p-4-1) · [4.2 摘要](#p-4-2) · [4.3 文献综述](#p-4-3) · [4.4 方法](#p-4-4) · [4.5 结果与讨论](#p-4-5) · [4.6 结论](#p-4-6) · [4.7 未来工作](#p-4-7) · [4.8 论文标题](#p-4-8) · [4.9 相关工作](#p-4-9) · [4.10 引言](#p-4-10) |
-| [实验与图表](#cat-experiments-figures) | [5.1 实验分析](#p-5-1) · [5.2 绘图推荐](#p-5-2) · [5.3 图标题](#p-5-3) · [5.4 表标题](#p-5-4) · [5.5 架构图](#p-5-5) |
+| [实验与图表](#cat-experiments-figures) | [5.1 实验分析](#p-5-1) · [5.2 绘图推荐](#p-5-2) · [5.3 图标题](#p-5-3) · [5.4 表标题](#p-5-4) · [5.5 架构图](#p-5-5) · [5.6 科研代码提速与验证（土豆姐）](#p-5-6) |
 | [审稿与投稿](#cat-review-submission) | [6.1 Reviewer 视角审稿](#p-6-1) · [6.2 回复审稿人](#p-6-2) · [6.3 投稿信](#p-6-3) |
 
 ---
@@ -1520,6 +1520,50 @@ Suggest 5 titles for the following abstract: [ABSTRACT PARAGRAPH]
 
 ---
 
+## 5.6 科研代码提速与验证（土豆姐） (Research code optimization and verification (@poteto))
+
+<a id="p-5-6"></a>
+
+### 首选候选
+
+> 来源：本仓库编写。四个挑战的思路来自 [Lauren（@poteto）的原帖](https://x.com/poteto/status/2126754224843473374)。科研场景和验证步骤由本仓库补充。
+
+```text
+【提速 100 倍】给定【脚本、运行命令、样例输入、硬件和计算预算】，怎样才能让这条分析流程快 100 倍？
+先测端到端耗时，定位最耗时的步骤。考虑换算法或消除重复计算，给出最小补丁。
+固定数据、划分、随机种子、精度和评估方法。在相同条件下复测，按【容差】核对逐样本输出。
+用中文列出前后耗时、实际加速比、最大输出偏差和复现命令。不能运行就标为未实测。没达到目标时说明瓶颈。
+```
+
+```text
+【代码减半】阅读【研究代码、入口命令、必须保留的行为和测试】，尝试把维护的代码行数减半。
+先找重复逻辑和有证据表明不再使用的分支。保留公开接口、实验条件、日志、测试和复现所需的文件。
+给出可逐项撤销的 diff。不要靠压行、搬到别处或删掉检查来凑数。
+用中文报告同一统计范围内的前后行数、行为对照结果和未验证项。若无法安全减半，说明哪些代码值得保留。
+```
+
+```text
+【把历史错误变成属性测试】阅读【修复记录、相关代码和测试框架】，逐条找出修复后必须始终成立的性质。
+例如，按样本 ID 合并预测与标签时，打乱标签表的行序不应改变每个样本的配对结果。
+为每条性质写可运行的测试，给出输入生成规则和最小失败样例。能运行时分别验证修复前失败、修复后通过。
+用中文列出修复记录、性质、测试命令和实测状态。缺少旧版本时明确标注，不能推测旧版本的测试结果。
+```
+
+```text
+【证明或找反例】从【方法说明、实现和输入约束】提取代码依赖却没有明说的不变量。
+例如，按受试者划分数据后，同一受试者的不同记录是否可能同时进入训练集和测试集？
+对每条写清前提和适用范围，尝试给出可检查的证明，或构造满足输入约束的最小反例并演示如何复现。
+用中文逐条标记已证明、已发现反例或尚未解决。仅通过有限次测试时，写明测试范围，不得声称已证明。
+```
+
+💡 **亮点**：四条独立提示词。要求报告真实加速比、行为对照、回归测试结果或最小反例。
+
+例：基线耗时 60 秒，优化后只处理一半样本用时 6 秒。两次工作量不同，不能报告 10 倍加速。
+
+本场景只有这一条候选（没有替代写法）。
+
+---
+
 # 六、审稿与投稿
 
 <a id="cat-review-submission"></a>
@@ -1799,10 +1843,10 @@ Main contributions: [在此处列出主要贡献，每条一句]
 | [ahmetbersoz/chatgpt-prompts-for-academic-writing](https://github.com/ahmetbersoz/chatgpt-prompts-for-academic-writing) | 11 | 仓库未声明 |
 | [alfonso0512/research-writing-skill](https://github.com/alfonso0512/research-writing-skill) | 9 | [MIT](https://github.com/alfonso0512/research-writing-skill/blob/main/LICENSE) |
 | [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 3 | [CC-BY-NC-4.0](https://github.com/Imbad0202/academic-research-skills/blob/main/LICENSE) |
-| 本仓库编写 | 9 | [LicenseRef-MITNC-1.0](LICENSE) |
-| **合计** | **47** | |
+| 本仓库编写 | 10 | [LicenseRef-MITNC-1.0](LICENSE) |
+| **合计** | **48** | |
 
-47 条候选中，38 条整理或改编自公开项目，9 条为本仓库编写。每条候选的来源行注明是原文、改编还是本仓库编写。figures4papers 仅作为 5.2 的另见资源，不计入候选。
+48 条候选中，38 条整理或改编自公开项目，10 条为本仓库编写。每条候选的来源行注明是原文、改编还是本仓库编写。figures4papers 仅作为 5.2 的另见资源，不计入候选。
 
 上游项目的许可和使用条款各不相同，转载、修改或再发布前请查看对应仓库。本仓库不替第三方内容重新授权。第三方条目的完整说明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
@@ -1819,4 +1863,4 @@ python tools/check.py
 
 有好用的 prompt 可以[填表提交](https://github.com/dengzhe-hou/Research-Writing-Prompts/issues/new?template=1_submit_prompt.yml)，觉得某条效果不好可以[提改进建议](https://github.com/dengzhe-hou/Research-Writing-Prompts/issues/new?template=2_improve_prompt.yml)，不用懂 Git。自己提 PR 的格式见 [CONTRIBUTING.md](CONTRIBUTING.md) 和 [PR 模板](.github/PULL_REQUEST_TEMPLATE.md)。
 
-最后更新：2026-12-01
+最后更新：2027-01-01
