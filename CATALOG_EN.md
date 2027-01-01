@@ -1799,7 +1799,7 @@ Main contributions: [在此处列出主要贡献，每条一句]
 | [ahmetbersoz/chatgpt-prompts-for-academic-writing](https://github.com/ahmetbersoz/chatgpt-prompts-for-academic-writing) | 11 | not declared |
 | [alfonso0512/research-writing-skill](https://github.com/alfonso0512/research-writing-skill) | 9 | [MIT](https://github.com/alfonso0512/research-writing-skill/blob/main/LICENSE) |
 | [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 3 | [CC-BY-NC-4.0](https://github.com/Imbad0202/academic-research-skills/blob/main/LICENSE) |
-| Written for this catalog | 9 | [CC-BY-4.0](LICENSE) |
+| Written for this catalog | 9 | [LicenseRef-MITNC-1.0](LICENSE) |
 | **Total** | **47** | |
 
 Of the 47 candidates, 38 are collected or adapted from public projects and 9 were written for this catalog. Each candidate's source line says whether it is verbatim, adapted or original. figures4papers is only a further-reading resource for 5.2 and is not counted as a candidate.

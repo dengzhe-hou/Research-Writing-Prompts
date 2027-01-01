@@ -98,8 +98,8 @@ For multi-step work such as literature reviews, drafting a whole paper or rebutt
 
 {{sources_table}}
 
-- Prompts written for this repository, the catalog arrangement and the site's content: **CC BY 4.0**, see [LICENSE](LICENSE).
-- Scripts under `tools/` and `eval/`, and the site's code: **MIT**, see [LICENSE-CODE](LICENSE-CODE).
+- The [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) covers original prompts, catalog arrangement and site text authored solely by Dengzhe Hou. Prior versions and other contributions retain their original terms.
+- Scripts and site code authored solely by Dengzhe Hou also use MITNC-1.0. Other contributors’ code retains its [MIT license](LICENSE-CODE).
 - Third-party prompts remain the property of their authors; per-entry status is in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). This repository does not relicense third-party content.
 
 Have a prompt that works well? [Submit it with a form](https://github.com/dengzhe-hou/Research-Writing-Prompts/issues/new?template=1_submit_prompt.yml), no Git needed. If a prompt misbehaves, [suggest an improvement](https://github.com/dengzhe-hou/Research-Writing-Prompts/issues/new?template=2_improve_prompt.yml). Accepted submissions and adopted suggestions are credited with your GitHub username on the prompt's source line and in the [CHANGELOG](CHANGELOG.md).

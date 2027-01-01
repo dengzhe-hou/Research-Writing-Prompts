@@ -96,8 +96,8 @@
 
 {{sources_table}}
 
-- 本仓库自己编写的 prompt、目录编排和站点上的内容：**CC BY 4.0**，见 [LICENSE](LICENSE)。
-- `tools/`、`eval/` 下的脚本和站点代码：**MIT**，见 [LICENSE-CODE](LICENSE-CODE)。
+- 侯登哲独立编写的 prompt、目录编排和站点文字采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。旧版及其他作者的贡献保留原许可。
+- 侯登哲独立编写的脚本和站点代码同样采用 MITNC-1.0。其他贡献者的代码保留 [MIT](LICENSE-CODE)。
 - 第三方 prompt 的版权归原作者，许可状态逐条见[第三方说明](THIRD_PARTY_NOTICES.md)。本仓库不替第三方内容重新授权。
 
 有好用的 prompt，欢迎直接[填表提交](https://github.com/dengzhe-hou/Research-Writing-Prompts/issues/new?template=1_submit_prompt.yml)，不用懂 Git。觉得某条效果不好，可以[提改进建议](https://github.com/dengzhe-hou/Research-Writing-Prompts/issues/new?template=2_improve_prompt.yml)。收录或采纳后会在这条 prompt 的来源行和 [CHANGELOG](CHANGELOG.md) 里写上你的 GitHub 用户名。

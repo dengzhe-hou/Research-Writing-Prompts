@@ -106,7 +106,7 @@ def render_badges(data: dict, zh: bool) -> str:
         badge("场景" if zh else "scenarios", c["scenarios"], "4d6bfe"),
         badge("候选模板" if zh else "candidates", c["candidates"], "4d6bfe"),
         badge("原创" if zh else "original", c["originals"], "8250df"),
-        badge("license", "CC BY 4.0", "2ea44f"),
+        badge("license", "MITNC-1.0", "2ea44f"),
     ]
     return "\n  ".join(f'<a href="{"CATALOG.md" if zh else "CATALOG_EN.md"}">{x}</a>' for x in items)
 

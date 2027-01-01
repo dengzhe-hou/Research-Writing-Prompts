@@ -1799,7 +1799,7 @@ Main contributions: [在此处列出主要贡献，每条一句]
 | [ahmetbersoz/chatgpt-prompts-for-academic-writing](https://github.com/ahmetbersoz/chatgpt-prompts-for-academic-writing) | 11 | 仓库未声明 |
 | [alfonso0512/research-writing-skill](https://github.com/alfonso0512/research-writing-skill) | 9 | [MIT](https://github.com/alfonso0512/research-writing-skill/blob/main/LICENSE) |
 | [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 3 | [CC-BY-NC-4.0](https://github.com/Imbad0202/academic-research-skills/blob/main/LICENSE) |
-| 本仓库编写 | 9 | [CC-BY-4.0](LICENSE) |
+| 本仓库编写 | 9 | [LicenseRef-MITNC-1.0](LICENSE) |
 | **合计** | **47** | |
 
 47 条候选中，38 条整理或改编自公开项目，9 条为本仓库编写。每条候选的来源行注明是原文、改编还是本仓库编写。figures4papers 仅作为 5.2 的另见资源，不计入候选。

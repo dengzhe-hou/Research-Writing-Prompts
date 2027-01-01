@@ -14,7 +14,7 @@
   <a href="CATALOG.md"><img alt="场景: 26" src="https://img.shields.io/badge/%E5%9C%BA%E6%99%AF-26-4d6bfe"/></a>
   <a href="CATALOG.md"><img alt="候选模板: 47" src="https://img.shields.io/badge/%E5%80%99%E9%80%89%E6%A8%A1%E6%9D%BF-47-4d6bfe"/></a>
   <a href="CATALOG.md"><img alt="原创: 9" src="https://img.shields.io/badge/%E5%8E%9F%E5%88%9B-9-8250df"/></a>
-  <a href="CATALOG.md"><img alt="license: CC BY 4.0" src="https://img.shields.io/badge/license-CC%20BY%204.0-2ea44f"/></a>
+  <a href="CATALOG.md"><img alt="license: MITNC-1.0" src="https://img.shields.io/badge/license-MITNC-1.0-2ea44f"/></a>
   <br>
   <a href="CATALOG.md"><b>完整目录</b> 📖</a> · <a href="#2-30-秒选一条"><b>30 秒选一条</b></a> · <a href="https://github.com/dengzhe-hou/Research-Writing-Prompts/issues/new?template=1_submit_prompt.yml"><b>提交 Prompt</b> ✍️</a>
 </div>
@@ -1273,13 +1273,13 @@ Sincerely,
 | [ahmetbersoz/chatgpt-prompts-for-academic-writing](https://github.com/ahmetbersoz/chatgpt-prompts-for-academic-writing) | 11 | 仓库未声明 |
 | [alfonso0512/research-writing-skill](https://github.com/alfonso0512/research-writing-skill) | 9 | [MIT](https://github.com/alfonso0512/research-writing-skill/blob/main/LICENSE) |
 | [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 3 | [CC-BY-NC-4.0](https://github.com/Imbad0202/academic-research-skills/blob/main/LICENSE) |
-| 本仓库编写 | 9 | [CC-BY-4.0](LICENSE) |
+| 本仓库编写 | 9 | [LicenseRef-MITNC-1.0](LICENSE) |
 | **合计** | **47** | |
 
 47 条候选中，38 条整理或改编自公开项目，9 条为本仓库编写。每条候选的来源行注明是原文、改编还是本仓库编写。figures4papers 仅作为 5.2 的另见资源，不计入候选。
 
-- 本仓库自己编写的 prompt、目录编排和站点上的内容：**CC BY 4.0**，见 [LICENSE](LICENSE)。
-- `tools/`、`eval/` 下的脚本和站点代码：**MIT**，见 [LICENSE-CODE](LICENSE-CODE)。
+- 侯登哲独立编写的 prompt、目录编排和站点文字采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。旧版及其他作者的贡献保留原许可。
+- 侯登哲独立编写的脚本和站点代码同样采用 MITNC-1.0。其他贡献者的代码保留 [MIT](LICENSE-CODE)。
 - 第三方 prompt 的版权归原作者，许可状态逐条见[第三方说明](THIRD_PARTY_NOTICES.md)。本仓库不替第三方内容重新授权。
 
 有好用的 prompt，欢迎直接[填表提交](https://github.com/dengzhe-hou/Research-Writing-Prompts/issues/new?template=1_submit_prompt.yml)，不用懂 Git。觉得某条效果不好，可以[提改进建议](https://github.com/dengzhe-hou/Research-Writing-Prompts/issues/new?template=2_improve_prompt.yml)。收录或采纳后会在这条 prompt 的来源行和 [CHANGELOG](CHANGELOG.md) 里写上你的 GitHub 用户名。
